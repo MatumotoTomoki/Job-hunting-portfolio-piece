@@ -316,8 +316,25 @@ Add-Pin $random 'Max' 'in' 'int' '' $null $SEED_MAX
 Add-Pin $random 'ReturnValue' 'out' 'int'
 Connect $random 'ReturnValue' $pickSeed 'HellSeed'
 Connect $noSeed 'then' $pickSeed 'execute'
+# % as a plain function call: UE 5.6's promotable operator node has no "Percent" operation (it saves as NO_OP, and the
+# cook fails on that ensure - the packaging failure of 2026-11-27). Defined here, past the helper lines (11-182) that
+# other generators read from this file by line number.
+function New-IntDivide($x, $y) {
+  $n = New-Call $MATH 'Divide_IntInt' $true $x $y
+  Add-Pin $n 'A' 'in' 'int'
+  Add-Pin $n 'B' 'in' 'int'
+  Add-Pin $n 'ReturnValue' 'out' 'int'
+  return $n
+}
+function New-Modulo($x, $y) {
+  $n = New-Call $MATH 'Percent_IntInt' $true $x $y
+  Add-Pin $n 'A' 'in' 'int'
+  Add-Pin $n 'B' 'in' 'int'
+  Add-Pin $n 'ReturnValue' 'out' 'int'
+  return $n
+}
 # Bit PairId of the seed: (HellSeed / 2^(PairId % 30)) % 2 == 1 -> CageA is the hell cage.
-$wrapped = New-Operator 'Percent' 'Percent_IntInt' 'int' '' 'int' 400 600
+$wrapped = (New-Modulo 400 600)
 Connect (New-VarGet 'PairId' $null 'int' '' $null 200 600) 'PairId' $wrapped 'A'
 (Get-Pin $wrapped 'B').Default = '30'
 $asReal = New-Call $MATH 'Conv_IntToDouble' $true 600 600
@@ -333,10 +350,10 @@ $whole = New-Call $MATH 'FTrunc' $true 1000 600
 Add-Pin $whole 'A' 'in' 'real' 'double'
 Add-Pin $whole 'ReturnValue' 'out' 'int'
 Connect $power 'ReturnValue' $whole 'A'
-$shifted = New-Operator 'Divide' 'Divide_IntInt' 'int' '' 'int' 1200 500
+$shifted = (New-IntDivide 1200 500)
 Connect (GiGet $cast 'HellSeed' 'int' '' 1000 450) 'HellSeed' $shifted 'A'
 Connect $whole 'ReturnValue' $shifted 'B'
-$bit = New-Operator 'Percent' 'Percent_IntInt' 'int' '' 'int' 1400 500
+$bit = (New-Modulo 1400 500)
 Connect $shifted 'ReturnValue' $bit 'A'
 (Get-Pin $bit 'B').Default = '2'
 $aIsHell = New-Operator 'EqualEqual' 'EqualEqual_IntInt' 'int' '' 'bool' 1600 500
