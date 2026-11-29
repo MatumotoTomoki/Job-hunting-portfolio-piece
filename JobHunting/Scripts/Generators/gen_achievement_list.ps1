@@ -185,6 +185,22 @@ function PaintIcon($cast, $imageName, $index, $indexPin, [double]$x, [double]$y)
 # =====================================================================================================================
 # WBP_AchievementList
 # =====================================================================================================================
+# % as a plain function call: UE 5.6's promotable operator node has no "Percent" operation (it saves as NO_OP, and the
+# cook fails on that ensure - the packaging failure of 2026-11-27).
+function New-IntDivide($x, $y) {
+  $n = New-Call $MATH 'Divide_IntInt' $true $x $y
+  Add-Pin $n 'A' 'in' 'int'
+  Add-Pin $n 'B' 'in' 'int'
+  Add-Pin $n 'ReturnValue' 'out' 'int'
+  return $n
+}
+function New-Modulo($x, $y) {
+  $n = New-Call $MATH 'Percent_IntInt' $true $x $y
+  Add-Pin $n 'A' 'in' 'int'
+  Add-Pin $n 'B' 'in' 'int'
+  Add-Pin $n 'ReturnValue' 'out' 'int'
+  return $n
+}
 Reset-Graph 100
 $construct = Event $USER_WIDGET 'Construct' 0 0
 $cast = GameInstance 300 0
@@ -240,11 +256,11 @@ Add-Pin $place 'InColumn' 'in' 'int' '' $null '0'
 Add-Pin $place 'ReturnValue' 'out' 'object' '' $GRID_SLOT
 Connect (SelfObject 'Grid' $GRID 3850 250) 'Grid' $place 'self'
 Connect $make 'ReturnValue' $place 'Content'
-$down = New-Operator 'Divide' 'Divide_IntInt' 'int' '' 'int' 3950 400
+$down = (New-IntDivide 3950 400)
 Connect (New-VarGet 'Row' $null 'int' '' $null 3750 400) 'Row' $down 'A'
 (Get-Pin $down 'B').Default = $COLUMNS
 Connect $down 'ReturnValue' $place 'InRow'
-$across = New-Operator 'Percent' 'Percent_IntInt' 'int' '' 'int' 3950 550
+$across = (New-Modulo 3950 550)
 Connect (New-VarGet 'Row' $null 'int' '' $null 3750 550) 'Row' $across 'A'
 (Get-Pin $across 'B').Default = $COLUMNS
 Connect $across 'ReturnValue' $place 'InColumn'

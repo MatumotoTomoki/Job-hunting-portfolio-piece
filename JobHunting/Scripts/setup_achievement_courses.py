@@ -9,6 +9,8 @@
 #     ACH_MELODY     start on the Forest Floor (where the threads end), goal on shard 1's island: no fall between
 #     ACH_SUN_DODGE  start on the landing outside the tower door, goal over the tower roof: no sun hit between (the sun's
 #                    catch puts the player back inside the door, past the start, so it cannot reset a run)
+#     ACH_SO_CLOSE   (2026-11-29) "A4 So Close Zone", a start gate under the last gap before the gate's island; the
+#                    fall respawn after it unlocks the achievement (AchievementHooks/Fall_SoClose.txt)
 # A gate already there (same label) is left alone. Safe to run again. Editor closed, or from the Output Log:
 #   UnrealEditor-Cmd.exe <full path>\JobHunting.uproject -run=pythonscript -script=<full path>\setup_achievement_courses.py -unattended -nop4 -nosplash -stdout
 import os
@@ -142,6 +144,30 @@ middle_y = (low.y + high.y) / 2.0
 gate("A4 Sun Dodge Start", low.x - 600.0, low.x - 100.0, middle_y - 400.0, middle_y + 400.0, high.z, "ACH_SUN_DODGE", False, False, True)
 low, high = bounds(labelled("Tower Roof"))
 gate("A4 Sun Dodge Goal", low.x, high.x, low.y, high.y, high.z, "ACH_SUN_DODGE", True, False, True)
+
+# So close (2026-11-29): a start gate filling the drop under the gap between the last island (A4 242) and the gate's
+# island (A4 243), from 2 m below the gate's top down to the fall catcher. Falling in it makes ACH_SO_CLOSE the
+# course; the fall respawn then unlocks it (AchievementHooks/Fall_SoClose.txt). A jump that makes it stays above.
+SO_CLOSE = "A4 So Close Zone"
+if any(a.get_actor_label() == SO_CLOSE for a in everything):
+    lines.append(SO_CLOSE + ": already there")
+else:
+    last_low, last_high = bounds(labelled("242 Island"))
+    gate_low, gate_high = bounds(labelled("243 Island"))
+    catcher_low, catcher_high = bounds(labelled("Fall Catcher"))
+    x0, x1 = last_high.x, gate_low.x
+    y0, y1 = min(last_low.y, gate_low.y) - 300.0, max(last_high.y, gate_high.y) + 300.0
+    z0, z1 = catcher_high.z + 100.0, gate_high.z - 200.0
+    if x1 - x0 < 100.0:
+        raise RuntimeError("No gap between A4 242 and A4 243: {:.0f}..{:.0f}".format(x0, x1))
+    zone = actors.spawn_actor_from_class(gate_class, unreal.Vector((x0 + x1) / 2.0, (y0 + y1) / 2.0, (z0 + z1) / 2.0),
+                                         unreal.Rotator(0.0, 0.0, 0.0))
+    zone.set_actor_label(SO_CLOSE)
+    zone.set_folder_path("Area4/Achievements")
+    zone.set_actor_scale3d(unreal.Vector((x1 - x0) / 100.0, (y1 - y0) / 100.0, (z1 - z0) / 100.0))
+    for name, value in (("IsGoal", False), ("AchievementId", "ACH_SO_CLOSE"), ("CheckFalls", False), ("CheckSunHits", False)):
+        zone.set_editor_property(name, value)
+    lines.append("{}: x {:.0f}..{:.0f}, y {:.0f}..{:.0f}, z {:.0f}..{:.0f}".format(SO_CLOSE, x0, x1, y0, y1, z0, z1))
 lines.append("{} saved {}".format(LEVEL, level.save_current_level()))
 
 with open(os.path.join(unreal.Paths.project_saved_dir(), "setup_achievement_courses.txt"), "w", encoding="utf-8") as out:

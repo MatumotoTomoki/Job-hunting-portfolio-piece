@@ -1,6 +1,7 @@
 ﻿param([string]$OutDir, [switch]$Secret)
 # -Secret: BP_SecretGate_EventGraph.txt for the hidden stages' last gate (LV_Secret4, 2026-11-23): the same show, but
-#   the ending is ACH_SECRET_CLEAR and, 4 s on, back to LV_Title - no clear screen, no main achievements, no best time.
+#   the ending is ACH_SECRET_CLEAR, then (2026-11-29) the same clear screen (ShowGameClear) - no main achievements,
+#   no best time.
 # Paste text for BP_HeavenGate (setup_heaven_gate.py; area 4's ending, 2026-11-22):
 #   Touch (the player walks into Trigger, once): Started, StartedAt = now, ClearTime = the character's ElapsedTime;
 #     the player's input off, the view cuts to ShowCamera; OpenSeconds + 0.6 s later back to the player (they walk
@@ -141,11 +142,16 @@ if ($Secret) {
   Connect $putBack 'then' $gi 'execute'
   $clear = Unlock $gi 'ACH_SECRET_CLEAR' 4500 0
   Connect $gi 'then' $clear 'execute'
-  $rest = Delay '4.0' 4800 0
-  Connect $clear 'then' $rest 'execute'
-  $title = OpenLevel 5100 0
-  (Get-Pin $title 'LevelName').Default = 'LV_Title'
-  Connect $rest 'then' $title 'execute'
+  # (2026-11-29, the user: "通常エリアと同じように") the same clear screen as area 4's: the controller's ShowGameClear
+  # (WBP_GameClear, paused). The best time is not written: HeightSave's best is the main run's.
+  $pc = CastTo $PC_CLASS 'AsBP Third Person Player Controller' 4800 0
+  Connect (Controller 4600 250) 'ReturnValue' $pc 'Object'
+  Connect $clear 'then' $pc 'execute'
+  Connect $gi 'CastFailed' $pc 'execute'
+  $show = New-Call $PC_CLASS 'ShowGameClear' $false 5100 0
+  Add-Pin $show 'self' 'in' 'object' '' $PC_CLASS
+  Connect $pc 'AsBP Third Person Player Controller' $show 'self'
+  Connect $pc 'then' $show 'execute'
 } else {# ----- the clear-time achievements -----
 $gi = GameInstance 4200 0
 Connect $putBack 'then' $gi 'execute'

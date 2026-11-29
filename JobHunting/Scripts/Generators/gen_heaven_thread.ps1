@@ -451,5 +451,12 @@ $snapSound = SoundPlay 'SnapSound' 5500 2300
 $snapFx = FxPlay 'SnapFx' 5800 2300
 $returnSound = SoundPlay 'ReturnSound' 7100 1700
 $returnFx = FxPlay 'ReturnFx' 7400 1700
-Chain @($let2, $when2, $fall2, $snapAt, $snapSound, $snapFx, $gone, $hideW, $hideR, $wait, $back, $showW, $returnSound, $returnFx)
+# (2026-11-29) the snap is ACH_THREAD (as AchievementHooks/Unlock_ACH_THREAD.txt, pasted after SnapFx).
+$threadGi = GameInstance 6100 2300
+$threadUnlock = New-Call $GI_CLASS 'UnlockAchievement' $false 6400 2300
+Add-Pin $threadUnlock 'self' 'in' 'object' '' $GI_CLASS
+Add-Pin $threadUnlock 'ID' 'in' 'name' '' $null 'ACH_THREAD'
+Connect $threadGi $GI_OUT $threadUnlock 'self'
+Connect $threadGi 'CastFailed' $gone 'execute'
+Chain @($let2, $when2, $fall2, $snapAt, $snapSound, $snapFx, $threadGi, $threadUnlock, $gone, $hideW, $hideR, $wait, $back, $showW, $returnSound, $returnFx)
 Write-Graph 'BP_SpiderThread_EventGraph.txt'

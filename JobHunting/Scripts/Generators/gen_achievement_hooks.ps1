@@ -289,6 +289,31 @@ Save-Hook 'Count_Fall.txt'
 CountUp 'SunHitCount'
 Save-Hook 'Count_SunHit.txt'
 
+# ----- ACH_SO_CLOSE (2026-11-29): Fall_SoClose.txt, the character's fall check, after Set FallCount (Count_Fall) -----
+# The box "A4 So Close Zone" (setup_achievement_courses.py) under the gap between area 4's last island and the gate's
+# island makes ACH_SO_CLOSE the GI's CourseId; a fall respawn while it is: the achievement, CourseId None.
+# Wire: Set FallCount.then -> this Cast; the reroute at the right end -> what Set FallCount led to before. (The
+# Branch's False and the Cast's Cast Failed already go to the reroute.)
+Reset-Graph 900
+$cast = GameInstance 250 0
+$near = New-Operator 'EqualEqual' 'EqualEqual_NameName' 'name' '' 'bool' 550 250
+Connect (GiGet $cast 'CourseId' 'name' '' 350 250) 'CourseId' $near 'A'
+(Get-Pin $near 'B').Default = 'ACH_SO_CLOSE'
+$wasNear = New-Branch 600 0
+Connect $near 'ReturnValue' $wasNear 'Condition'
+Connect $cast 'then' $wasNear 'execute'
+$closeUnlock = Unlock $cast 'ACH_SO_CLOSE' 900
+Connect $wasNear 'then' $closeUnlock 'execute'
+$cleared = GiSet $cast 'CourseId' 'name' '' 1250 0 'None'
+Connect $closeUnlock 'then' $cleared 'execute'
+$onward = New-Node '/Script/BlueprintGraph.K2Node_Knot' @() 1600 0
+Add-Pin $onward 'InputPin' 'in' 'exec'
+Add-Pin $onward 'OutputPin' 'out' 'exec'
+Connect $cleared 'then' $onward 'InputPin'
+Connect $wasNear 'else' $onward 'InputPin'
+Connect $cast 'CastFailed' $onward 'InputPin'
+Save-Hook 'Fall_SoClose.txt'
+
 # ----- BP_CourseGate's whole Event Graph (Scripts/BP_CourseGate_EventGraph.txt) -----
 # The player entering Box: a start gate (IsGoal off) makes AchievementId the GI's CourseId and notes FallCount and
 # SunHitCount; a goal gate unlocks AchievementId if that course is the one running and, as asked (CheckFalls,
