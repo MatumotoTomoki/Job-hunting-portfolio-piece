@@ -1,4 +1,4 @@
-param([string]$OutDir)
+﻿param([string]$OutDir)
 # Paste text for hooking an achievement into an existing blueprint: Scripts/AchievementHooks/Unlock_<ID>.txt, one per
 # achievement in setup_achievements.py. Each holds three nodes: Get Game Instance -> Cast To BP_MyGameInstance ->
 # Unlock Achievement (ID filled in). Paste it next to the moment the achievement is earned and wire it in by hand:
@@ -208,6 +208,59 @@ Connect $cast $GI_OUT $enterUnlock 'self'
 Connect $enterName 'ReturnValue' $enterUnlock 'ID'
 Connect $secretHere 'then' $enterUnlock 'execute'
 Save-Hook 'AreaStart_EnterSecret.txt'
+
+# ----- BP_AreaStart, Begin Play, right after Set AreaCoinTotal (2026-12-01): the coin count from the run's record -----
+# TakenInArea/TakenLevel were counted apart from TakenCoinIds: a stage reset zeroed the count while the record kept the
+# coins gone, and coins taken in another area moved TakenLevel away (the count read 0 with coins missing) - all 3 could
+# no longer be had. Now each stage start counts this level's ids in TakenCoinIds ("|<level>.<coin>|" one after another):
+#   TakenLevel = this level; TakenInArea = (Len(ids) - Len(ids with "|<level>." removed)) / Len("|<level>.")
+# Wire: Set AreaCoinTotal.then -> this Cast; the reroute at the right end -> what Set AreaCoinTotal led to before
+# (Cast Failed already goes to the reroute).
+Reset-Graph 900
+$cast = GameInstance 250 0
+$here = New-Call $STATICS 'GetCurrentLevelName' $false 550 0
+Add-Pin $here 'bRemovePrefixString' 'in' 'bool' '' $null 'true'
+Add-Pin $here 'ReturnValue' 'out' 'string'
+Connect $cast 'then' $here 'execute'
+$hereName = Pure $STRINGS 'Conv_StringToName' 750 250 @(,@('InString', 'string')) 'name'
+ConstRef $hereName @('InString')
+Connect $here 'ReturnValue' $hereName 'InString'
+$setLevel = GiSet $cast 'TakenLevel' 'name' '' 900 0
+Connect $hereName 'ReturnValue' $setLevel 'TakenLevel'
+Connect $here 'then' $setLevel 'execute'
+$open = Pure $STRINGS 'Concat_StrStr' 750 400 @(@('A', 'string', $null, '|'), @('B', 'string')) 'string'
+ConstRef $open @('A', 'B')
+Connect $here 'ReturnValue' $open 'B'
+$key = Pure $STRINGS 'Concat_StrStr' 950 400 @(@('A', 'string'), @('B', 'string', $null, '.')) 'string'
+ConstRef $key @('A', 'B')
+Connect $open 'ReturnValue' $key 'A'
+$coinIds = GiGet $cast 'TakenCoinIds' 'string' '' 950 550
+$without = Pure $STRINGS 'Replace' 1200 550 @(@('SourceString', 'string'), @('From', 'string'), @('To', 'string', $null, ''), @('SearchCase', 'byte', "/Script/CoreUObject.Enum'/Script/CoreUObject.ESearchCase'", 'IgnoreCase')) 'string'
+ConstRef $without @('SourceString', 'From', 'To')
+Connect $coinIds 'TakenCoinIds' $without 'SourceString'
+Connect $key 'ReturnValue' $without 'From'
+function StrLen($node, $pin, [double]$x, [double]$y) {
+  $n = Pure $STRINGS 'Len' $x $y @(,@('S', 'string')) 'int'
+  ConstRef $n @('S')
+  Connect $node $pin $n 'S'
+  return $n
+}
+$removed = New-Operator 'Subtract' 'Subtract_IntInt' 'int' '' 'int' 1650 450
+Connect (StrLen $coinIds 'TakenCoinIds' 1450 400) 'ReturnValue' $removed 'A'
+Connect (StrLen $without 'ReturnValue' 1450 550) 'ReturnValue' $removed 'B'
+# (a plain Divide call: the promotable ÷ node saves as NO_OP and breaks the cook - 2026-11-27)
+$count = Pure $MATH 'Divide_IntInt' 1850 500 @(@('A', 'int'), @('B', 'int')) 'int'
+Connect $removed 'ReturnValue' $count 'A'
+Connect (StrLen $key 'ReturnValue' 1650 650) 'ReturnValue' $count 'B'
+$setCount = GiSet $cast 'TakenInArea' 'int' '' 1250 0
+Connect $count 'ReturnValue' $setCount 'TakenInArea'
+Connect $setLevel 'then' $setCount 'execute'
+$onward = New-Node '/Script/BlueprintGraph.K2Node_Knot' @() 1600 0
+Add-Pin $onward 'InputPin' 'in' 'exec'
+Add-Pin $onward 'OutputPin' 'out' 'exec'
+Connect $setCount 'then' $onward 'InputPin'
+Connect $cast 'CastFailed' $onward 'InputPin'
+Save-Hook 'AreaStart_CoinCount.txt'
 
 # ----- items and flags (step 4b-2): "<level>.<this actor>" goes on a GI list once; the list full -> the achievement -----
 #   Item_Taken.txt   in each item BP (BP_Item, BP_Item2, BP_2jump), just before its Destroy Actor: also RunTookItem
