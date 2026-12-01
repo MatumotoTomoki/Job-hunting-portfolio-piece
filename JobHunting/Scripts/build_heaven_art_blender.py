@@ -696,6 +696,16 @@ def dress(b, piece, index, route):
         return "Island"
     if kind == "block":
         _, x0, x1, y0, y1, z0, z1, look, name = piece
+        if name == "Parapet":
+            # (2026-12-01) A parapet's end runs into the Iwato corridor's wall: both faces on the same plane flickered.
+            # The parapet's art stops at the wall's outer face (its collision box is unchanged).
+            for other in route.pieces:
+                if other[0] == "block" and other[8] == "Corridor Wall" and other[1] < x1 and other[2] > x0 \
+                        and other[3] < y1 and other[4] > y0:
+                    if (y0 + y1) < (other[3] + other[4]):
+                        y1 = min(y1, other[3])
+                    else:
+                        y0 = max(y0, other[4])
         lo, hi = bl(x0, y1, z0), bl(x1, y0, z1)
         tall = z1 - z0 > 2.5 * min(x1 - x0, y1 - y0)
         if look == "darkstone":

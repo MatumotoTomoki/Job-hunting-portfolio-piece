@@ -1,1 +1,1 @@
-SM_SecretHeaven_6: Gate Lintel 1, Gate Pillar 2, 1194 vertices
+SM_Heaven_5: Corridor Wall 2, Iwato Corridor 1, Parapet 5, Wing Pedestal 1, 3960 vertices
