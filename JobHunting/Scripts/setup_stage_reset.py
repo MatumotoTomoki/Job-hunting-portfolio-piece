@@ -21,7 +21,12 @@ TYPES = {"name": NAME, "names": pins.get_array_type(NAME), "string": pins.get_ba
 VARIABLES = [("SnapshotLevel", "name"), ("StageCoinIds", "string"), ("StageItems", "names"), ("StageFlags", "names"),
              ("StageAchievements", "names"), ("StageFreeCount", "int"), ("StageHasStats", "bool"),
              ("StageWalkSpeed", "real"), ("StageJumpZ", "real"), ("StageJumpCount", "int"),
-             ("StageRunFell", "bool"), ("StageRunUsedFlag", "bool"), ("StageRunTookItem", "bool")]
+             ("StageRunFell", "bool"), ("StageRunUsedFlag", "bool"), ("StageRunTookItem", "bool"),
+             # (2026-12-01) the checkpoint flags kept for the run, so a trip to hell keeps them (gen_checkpoint_post.ps1):
+             # "|<level>.<flag>|" one after another for raised / broken flags, and the player's checkpoint; a new run
+             # clears them (BP_TitleBgm, the clear screen's もう一度), the stage reset puts back their Stage* copies.
+             ("KeptFlags", "string"), ("KeptBrokenFlags", "string"), ("KeptActiveFlag", "string"),
+             ("StageKeptFlags", "string"), ("StageKeptBroken", "string"), ("StageKeptActive", "string")]
 
 bp = unreal.load_asset(GAME_INSTANCE)
 defaults = unreal.get_default_object(bp.generated_class())
