@@ -1,4 +1,4 @@
-param([string]$OutDir)
+﻿param([string]$OutDir)
 # Paste text for the checkpoint flag as it works since 2026-11-19 (the user: the flags stand in the level from the
 # start, broken; touched, a flag stands up and from then on every fall comes back to it): BP_CheckpointFlag_EventGraph.txt
 # (components and variables from setup_checkpoint_flags.py).
@@ -12,6 +12,8 @@ param([string]$OutDir)
 #   BreakFlag (kept: the character's old plant-a-flag graph still calls it): the top snaps over, the flag is removed.
 #   Achievements (2026-11-21): raising adds the flag to GI RaisedFlags (ACH_FLAGS once FlagTotal are up); breaking it
 #     with E is ACH_BREAK_FLAG. Only flags in LV_Area* levels go on RaisedFlags (11-25: the hidden stages' don't count).
+#   Kept for the run (2026-12-01): raised / broken flags and the checkpoint are noted in the GI (KeptFlags,
+#     KeptBrokenFlags, KeptActiveFlag) and come back at Begin Play, so a trip to hell (the level reopened) keeps them.
 if (-not $OutDir) { throw 'OutDir is required' }
 $lightGen = Get-Content -LiteralPath (Join-Path $(if ($PSScriptRoot) { ($GenDir = $PSScriptRoot) } else { $GenDir }) 'gen_heaven_light.ps1') -Encoding UTF8
 $cut = ($lightGen | Select-String -Pattern '^# ===== BP_LightBeam' | Select-Object -First 1).LineNumber - 1
@@ -53,6 +55,112 @@ Add-Pin $lie 'SweepHitResult' 'out' 'struct' '' $HIT
 Add-Pin $lie 'bTeleport' 'in' 'bool' '' $null 'true'
 Connect (Comp 'Upper' $SCENE 100 200) 'Upper' $lie 'self'
 Connect $begin 'then' $lie 'execute'
+
+# ----- Kept for the run (2026-12-01, the user: back from hell the flags were all broken again and a fall went back to
+# the start): GI KeptFlags / KeptBrokenFlags hold "|<level>.<flag>|" for each flag raised / broken this run, and
+# KeptActiveFlag the player's checkpoint. A flag found there at Begin Play comes back as it was (setup_stage_reset.py
+# adds them; a new run clears them, the stage reset puts them back as they were on entering).
+function StrContains($in, $inPin, $what, $whatPin, [double]$x, [double]$y) {
+  $n = New-Call $STRINGS 'Contains' $true $x $y
+  Add-Pin $n 'SearchIn' 'in' 'string'
+  Add-Pin $n 'Substring' 'in' 'string'
+  Add-Pin $n 'bUseCase' 'in' 'bool' '' $null 'false'
+  Add-Pin $n 'bSearchFromEnd' 'in' 'bool' '' $null 'false'
+  Add-Pin $n 'ReturnValue' 'out' 'bool'
+  foreach ($pin in 'SearchIn', 'Substring') { (Get-Pin $n $pin) | Add-Member -NotePropertyName ConstRef -NotePropertyValue $true -Force }
+  Connect $in $inPin $n 'SearchIn'
+  Connect $what $whatPin $n 'Substring'
+  return $n
+}
+function StrJoin($a, $aPin, $aText, $b, $bPin, $bText, [double]$x, [double]$y) {
+  $n = New-Call $STRINGS 'Concat_StrStr' $true $x $y
+  Add-Pin $n 'A' 'in' 'string' '' $null $aText
+  Add-Pin $n 'B' 'in' 'string' '' $null $bText
+  Add-Pin $n 'ReturnValue' 'out' 'string'
+  foreach ($pin in 'A', 'B') { (Get-Pin $n $pin) | Add-Member -NotePropertyName ConstRef -NotePropertyValue $true -Force }
+  if ($a) { Connect $a $aPin $n 'A' }
+  if ($b) { Connect $b $bPin $n 'B' }
+  return $n
+}
+# "|<level>.<this flag>|" from a GetCurrentLevelName node (in the chain): returns the last Concat.
+function KeptId($levelNode, [double]$x, [double]$y) {
+  $me = New-Node '/Script/BlueprintGraph.K2Node_Self' @() $x ($y + 150)
+  Add-Pin $me 'self' 'out' 'object' '' $ACTOR
+  $myName = New-Call $SYSTEM 'GetObjectName' $true ($x + 150) ($y + 150)
+  Add-Pin $myName 'Object' 'in' 'object' '' $OBJECT
+  Add-Pin $myName 'ReturnValue' 'out' 'string'
+  Connect $me 'self' $myName 'Object'
+  $a = StrJoin $null $null '|' $levelNode 'ReturnValue' $null $x $y
+  $b = StrJoin $a 'ReturnValue' $null $null $null '.' ($x + 200) $y
+  $c = StrJoin $b 'ReturnValue' $null $myName 'ReturnValue' $null ($x + 400) $y
+  return (StrJoin $c 'ReturnValue' $null $null $null '|' ($x + 600) $y)
+}
+function LevelNow([double]$x, [double]$y) {
+  $n = New-Call $STATICS 'GetCurrentLevelName' $false $x $y
+  Add-Pin $n 'bRemovePrefixString' 'in' 'bool' '' $null 'true'
+  Add-Pin $n 'ReturnValue' 'out' 'string'
+  return $n
+}
+function AsPlayer([double]$x, [double]$y) {
+  $n = New-Node '/Script/BlueprintGraph.K2Node_DynamicCast' @("TargetType=`"$CHARACTER_BP`"") $x $y
+  Add-Exec $n
+  Add-Pin $n 'CastFailed' 'out' 'exec'
+  Add-Pin $n 'Object' 'in' 'object' '' $OBJECT
+  Add-Pin $n 'AsBP Third Person Character 1' 'out' 'object' '' $CHARACTER_BP
+  Add-Pin $n 'bSuccess' 'out' 'bool'
+  Connect (Player ($x - 200) ($y + 200)) 'ReturnValue' $n 'Object'
+  return $n
+}
+# Begin Play, after the broken pose: a moment for the player to exist, then the kept state.
+$settle = Delay '0.2' 600 0
+Connect $lie 'then' $settle 'execute'
+$keptGi = GameInstance 900 0
+Connect $settle 'then' $keptGi 'execute'
+$keptLevel = LevelNow 1200 0
+Connect $keptGi 'then' $keptLevel 'execute'
+$keptId = KeptId $keptLevel 1200 (-450)
+$wasBroken = New-Branch 1500 0
+Connect (StrContains (GiGet $keptGi 'KeptBrokenFlags' 'string' '' 1700 (-250)) 'KeptBrokenFlags' $keptId 'ReturnValue' 1950 (-250)) 'ReturnValue' $wasBroken 'Condition'
+Connect $keptLevel 'then' $wasBroken 'execute'
+# broken this run: it stays tipped over and can't be raised again
+$brokenRaised = SetSelf 'Raised' 'bool' 'true' 1800 (-150)
+$brokenBroken = SetSelf 'Broken' 'bool' 'true' 2050 (-150)
+Connect $wasBroken 'then' $brokenRaised 'execute'
+Connect $brokenRaised 'then' $brokenBroken 'execute'
+# raised this run: stands straight at once
+$wasRaised = New-Branch 1800 150
+Connect (StrContains (GiGet $keptGi 'KeptFlags' 'string' '' 1600 350) 'KeptFlags' $keptId 'ReturnValue' 1800 350) 'ReturnValue' $wasRaised 'Condition'
+Connect $wasBroken 'else' $wasRaised 'execute'
+$upAgain = SetSelf 'Raised' 'bool' 'true' 2100 150
+$stand = New-Call $SCENE 'K2_SetRelativeLocationAndRotation' $false 2350 150
+Add-Pin $stand 'self' 'in' 'object' '' $SCENE
+Add-Pin $stand 'NewLocation' 'in' 'struct' '' $VECTOR $JOINT
+Add-Pin $stand 'NewRotation' 'in' 'struct' '' $ROTATOR $UPRIGHT
+Add-Pin $stand 'bSweep' 'in' 'bool' '' $null 'false'
+Add-Pin $stand 'SweepHitResult' 'out' 'struct' '' $HIT
+Add-Pin $stand 'bTeleport' 'in' 'bool' '' $null 'true'
+Connect (Comp 'Upper' $SCENE 2150 350) 'Upper' $stand 'self'
+Connect $wasRaised 'then' $upAgain 'execute'
+Connect $upAgain 'then' $stand 'execute'
+# ...and if it was the checkpoint, it is again
+$wasActive = New-Branch 2650 150
+$sameId = New-Call $STRINGS 'EqualEqual_StrStr' $true 2500 400
+Add-Pin $sameId 'A' 'in' 'string'
+Add-Pin $sameId 'B' 'in' 'string'
+Add-Pin $sameId 'ReturnValue' 'out' 'bool'
+foreach ($pin in 'A', 'B') { (Get-Pin $sameId $pin) | Add-Member -NotePropertyName ConstRef -NotePropertyValue $true -Force }
+Connect (GiGet $keptGi 'KeptActiveFlag' 'string' '' 2300 500) 'KeptActiveFlag' $sameId 'A'
+Connect $keptId 'ReturnValue' $sameId 'B'
+Connect $sameId 'ReturnValue' $wasActive 'Condition'
+Connect $stand 'then' $wasActive 'execute'
+$keptCast = AsPlayer 2950 150
+Connect $wasActive 'then' $keptCast 'execute'
+$keptCheckpoint = New-VarSet 'ActiveFlag' $CHARACTER_BP 'object' $FLAG_BP 3250 150
+Connect $keptCast 'AsBP Third Person Character 1' $keptCheckpoint 'self'
+$selfKept = New-Node '/Script/BlueprintGraph.K2Node_Self' @() 3100 350
+Add-Pin $selfKept 'self' 'out' 'object' '' $ACTOR
+Connect $selfKept 'self' $keptCheckpoint 'ActiveFlag'
+Connect $keptCast 'then' $keptCheckpoint 'execute'
 
 # ----- touched: stands up, becomes the checkpoint -----
 $touch = Event 'ReceiveActorBeginOverlap' 0 500
@@ -168,7 +276,15 @@ Connect $everyFlag 'then' $flagsDone 'execute'
 Connect $flagsDone 'then' $cast 'execute'
 Connect $everyFlag 'else' $cast 'execute'
 Connect $counts 'else' $cast 'execute'
-Connect $remember 'then' $standUp 'Move'
+# Kept for the run (2026-12-01): on KeptFlags, and the checkpoint is this one.
+$raiseId = KeptId $levelName 1650 (-700)
+$keepRaised = GiSet $gi 'KeptFlags' 'string' '' 1450 900
+Connect (StrJoin (GiGet $gi 'KeptFlags' 'string' '' 1250 1100) 'KeptFlags' $null $raiseId 'ReturnValue' $null 1450 1100) 'ReturnValue' $keepRaised 'KeptFlags'
+$keepActive = GiSet $gi 'KeptActiveFlag' 'string' '' 1750 900
+Connect $raiseId 'ReturnValue' $keepActive 'KeptActiveFlag'
+Connect $remember 'then' $keepRaised 'execute'
+Connect $keepRaised 'then' $keepActive 'execute'
+Connect $keepActive 'then' $standUp 'Move'
 
 # ----- the player walks away: stop listening to E -----
 $leave = Event 'ReceiveActorEndOverlap' 0 1700
@@ -232,10 +348,19 @@ $gi2 = GameInstance 850 2000
 $selfBreak = Achieve $gi2 'ACH_BREAK_FLAG' 1100 2000
 Connect $markBroken 'then' $gi2 'execute'
 Connect $gi2 'then' $selfBreak 'execute'
-Connect $selfBreak 'then' $cast2 'execute'
+# Kept for the run (2026-12-01): on KeptBrokenFlags; if it was the checkpoint, KeptActiveFlag is cleared too.
+$breakLevel = LevelNow 1350 1800
+$breakId = KeptId $breakLevel 1350 1500
+$keepBroken = GiSet $gi2 'KeptBrokenFlags' 'string' '' 1650 1800
+Connect (StrJoin (GiGet $gi2 'KeptBrokenFlags' 'string' '' 1450 2000) 'KeptBrokenFlags' $null $breakId 'ReturnValue' $null 1650 2000) 'ReturnValue' $keepBroken 'KeptBrokenFlags'
+Connect $selfBreak 'then' $breakLevel 'execute'
+Connect $breakLevel 'then' $keepBroken 'execute'
+Connect $keepBroken 'then' $cast2 'execute'
 Connect $cast2 'then' $mine 'execute'
 Connect $mine 'then' $forget 'execute'
-Connect $forget 'then' $fallOver 'Move'
+$noKept = GiSet $gi2 'KeptActiveFlag' 'string' '' 1900 2100 ''
+Connect $forget 'then' $noKept 'execute'
+Connect $noKept 'then' $fallOver 'Move'
 Connect $mine 'else' $fallOver 'Move'
 Connect $cast2 'CastFailed' $fallOver 'Move'
 

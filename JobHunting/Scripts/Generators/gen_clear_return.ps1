@@ -18,7 +18,17 @@ Connect $cast 'then' $clear 'execute'
 $unpause = New-Call $STATICS 'SetGamePaused' $false 850 0
 Add-Pin $unpause 'bPaused' 'in' 'bool' '' $null 'false'
 Add-Pin $unpause 'ReturnValue' 'out' 'bool'
-Connect $clear 'then' $unpause 'execute'
+# (2026-12-01) もう一度 is a new run: the checkpoint flags kept for the last one are forgotten (the title does it too).
+$last = $clear
+if ($Again) {
+  $kx = 550
+  foreach ($kept in 'KeptFlags', 'KeptBrokenFlags', 'KeptActiveFlag') {
+    $n = GiSet $cast $kept 'string' '' $kx 300 ''
+    Connect $last 'then' $n 'execute'
+    $last = $n; $kx += 300
+  }
+}
+Connect $last 'then' $unpause 'execute'
 Connect $cast 'CastFailed' $unpause 'execute'
 $open = OpenLevel 1150 0
 (Get-Pin $open 'LevelName').Default = $(if ($Again) { 'LV_Area1_Ruins' } else { 'LV_Title' })

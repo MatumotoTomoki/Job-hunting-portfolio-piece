@@ -27,7 +27,16 @@ $playing = New-Branch 1150 0
 $current = GiGet $cast 'BgmAudioComponent' 'object' '' 950 250
 (Get-Pin $current 'BgmAudioComponent').Obj = $AUDIO
 Connect (Valid $current 'BgmAudioComponent' 1100 250) 'ReturnValue' $playing 'Condition'
-Connect $cast 'then' $playing 'execute'
+# (2026-12-01) the title is a new run: the checkpoint flags kept for the last one are forgotten.
+$clearKept = @()
+$kx = 850
+foreach ($kept in 'KeptFlags', 'KeptBrokenFlags', 'KeptActiveFlag') {
+  $clearKept += GiSet $cast $kept 'string' '' $kx 600 ''
+  $kx += 300
+}
+Connect $cast 'then' $clearKept[0] 'execute'
+Chain $clearKept
+Connect $clearKept[-1] 'then' $playing 'execute'
 # the old one stopped
 $stop = New-Call $AUDIO 'Stop' $false 1450 -200
 Add-Pin $stop 'self' 'in' 'object' '' $AUDIO

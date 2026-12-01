@@ -94,7 +94,11 @@ $PAIRS = @(
   @('SavedJumpCount', 'StageJumpCount', 'int', '', 'None'),
   @('RunFell', 'StageRunFell', 'bool', '', 'None'),
   @('RunUsedFlag', 'StageRunUsedFlag', 'bool', '', 'None'),
-  @('RunTookItem', 'StageRunTookItem', 'bool', '', 'None'))
+  @('RunTookItem', 'StageRunTookItem', 'bool', '', 'None'),
+  # (2026-12-01) the flags kept for the run (gen_checkpoint_post.ps1, setup_stage_reset.py)
+  @('KeptFlags', 'StageKeptFlags', 'string', '', 'None'),
+  @('KeptBrokenFlags', 'StageKeptBroken', 'string', '', 'None'),
+  @('KeptActiveFlag', 'StageKeptActive', 'string', '', 'None'))
 
 Reset-Graph 100
 # ===== SnapshotStage =====
