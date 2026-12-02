@@ -6,6 +6,8 @@ param([string]$OutDir)
 #                                  seconds (Active, streaks shown) and rests GustOff seconds, round and round. Tick:
 #                                  while Active and the player is in Zone, the player's velocity gains
 #                                  forward * Strength * (1 - speed along forward / MaxSpeed, kept 0..1) * dt.
+#                                  WindSound (2026-12-02) sits at the box point nearest the player, fades in/out with
+#                                  the gusts (always on for a steady wind), at SE Volume x Master Volume.
 if (-not $OutDir) { throw 'OutDir is required' }
 $cageGen = Join-Path $(if ($PSScriptRoot) { ($GenDir = $PSScriptRoot) } else { $GenDir }) 'gen_hell_cage.ps1'
 $defs = Get-Content -LiteralPath $cageGen -Encoding UTF8 | Select-Object -Skip 10 -First 172
@@ -195,9 +197,43 @@ function WindFx($func, [double]$x, [double]$y) {
 }
 $fxOn = WindFx 'Activate' 1500 (-300)
 $fxOff = WindFx 'Deactivate' 2650 (-300)
-Connect $begin 'then' $gusty 'execute'
+# The wind's sound (WindSound, setup_wind_sounds.py, 2026-12-02): at SE Volume x Master Volume, set at Begin Play; in
+# as a gust starts (when the push starts), out as it rests; a steady wind (no gusts) plays it from the start.
+$WIND_AUDIO = "/Script/CoreUObject.Class'/Script/Engine.AudioComponent'"
+function WindSoundGet([double]$x, [double]$y) { New-VarGet 'WindSound' $null 'object' '' $WIND_AUDIO $x $y }
+function WindIn($seconds, [double]$x, [double]$y) {
+  $n = New-Call $WIND_AUDIO 'FadeIn' $false $x $y
+  Add-Pin $n 'self' 'in' 'object' '' $WIND_AUDIO
+  Add-Pin $n 'FadeInDuration' 'in' 'real' 'float' $null $seconds
+  Add-Pin $n 'FadeVolumeLevel' 'in' 'real' 'float' $null '1.0'
+  Add-Pin $n 'StartTime' 'in' 'real' 'float' $null '0.0'
+  Connect (WindSoundGet ($x - 200) ($y + 200)) 'WindSound' $n 'self'
+  return $n
+}
+$windGi = GameInstance 300 (-900)
+$windVol = New-Operator 'Multiply' 'Multiply_DoubleDouble' 'real' 'double' 'real' 550 (-650)
+(Get-Pin $windVol 'ReturnValue').Sub = 'double'
+Connect (GiGet $windGi 'SE Volume' 'real' 'double' 350 (-700)) 'SE Volume' $windVol 'A'
+Connect (GiGet $windGi 'Master Volume' 'real' 'double' 350 (-600)) 'Master Volume' $windVol 'B'
+$windSetVol = New-Call $WIND_AUDIO 'SetVolumeMultiplier' $false 750 (-900)
+Add-Pin $windSetVol 'self' 'in' 'object' '' $WIND_AUDIO
+Add-Pin $windSetVol 'NewVolumeMultiplier' 'in' 'real' 'float'
+Connect (WindSoundGet 550 (-750)) 'WindSound' $windSetVol 'self'
+Connect $windVol 'ReturnValue' $windSetVol 'NewVolumeMultiplier'
+$steady = WindIn '1.0' 650 500
+$gustIn = WindIn '0.25' 1750 (-550)
+$gustOut = New-Call $WIND_AUDIO 'FadeOut' $false 2900 (-550)
+Add-Pin $gustOut 'self' 'in' 'object' '' $WIND_AUDIO
+Add-Pin $gustOut 'FadeOutDuration' 'in' 'real' 'float' $null '0.6'
+Add-Pin $gustOut 'FadeVolumeLevel' 'in' 'real' 'float' $null '0.0'
+Connect (WindSoundGet 2700 (-350)) 'WindSound' $gustOut 'self'
+Connect $begin 'then' $windGi 'execute'
+Connect $windGi 'then' $windSetVol 'execute'
+Connect $windGi 'CastFailed' $gusty 'execute'
+Connect $windSetVol 'then' $gusty 'execute'
 Connect $gusty 'then' $first 'execute'
-Chain @($first, $blow, $side1, $top1, $fxOn, $blowing, $rest, $side0, $top0, $fxOff, $resting)
+Connect $gusty 'else' $steady 'execute'
+Chain @($first, $blow, $side1, $top1, $fxOn, $gustIn, $blowing, $rest, $side0, $top0, $fxOff, $gustOut, $resting)
 # Round again.
 Connect $resting 'then' $blow 'execute'
 
@@ -247,7 +283,61 @@ Add-Pin $add 'Impulse' 'in' 'struct' '' $VECTOR
 Add-Pin $add 'bVelocityChange' 'in' 'bool' '' $null 'true'
 Connect (Movement 1750 1050) 'CharacterMovement' $add 'self'
 Connect $impulse 'ReturnValue' $add 'Impulse'
-Connect $tick 'then' $on 'execute'
+# The sound's place, every tick: the point of the box (the actor's local -50..50 cube) nearest the player.
+$TRANSFORM = "/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Transform'"
+$WIND_SCENE = "/Script/CoreUObject.Class'/Script/Engine.SceneComponent'"
+$boxXf = New-Call $null 'GetTransform' $true 300 2000   # "Get Actor Transform" is only its display name
+Add-Pin $boxXf 'ReturnValue' 'out' 'struct' '' $TRANSFORM
+$playerAt = New-Call $ACTOR 'K2_GetActorLocation' $true 300 2150
+Add-Pin $playerAt 'self' 'in' 'object' '' $ACTOR
+Add-Pin $playerAt 'ReturnValue' 'out' 'struct' '' $VECTOR
+Connect (Player 50 2150) 'ReturnValue' $playerAt 'self'
+$toLocal = New-Call $MATH 'InverseTransformLocation' $true 550 2050
+Add-Pin $toLocal 'T' 'in' 'struct' '' $TRANSFORM
+(Get-Pin $toLocal 'T') | Add-Member -NotePropertyName ConstRef -NotePropertyValue $true
+Add-Pin $toLocal 'Location' 'in' 'struct' '' $VECTOR
+Add-Pin $toLocal 'ReturnValue' 'out' 'struct' '' $VECTOR
+Connect $boxXf 'ReturnValue' $toLocal 'T'
+Connect $playerAt 'ReturnValue' $toLocal 'Location'
+$localParts = New-Call $MATH 'BreakVector' $true 800 2050
+Add-Pin $localParts 'InVec' 'in' 'struct' '' $VECTOR
+Add-Pin $localParts 'X' 'out' 'real' 'double'
+Add-Pin $localParts 'Y' 'out' 'real' 'double'
+Add-Pin $localParts 'Z' 'out' 'real' 'double'
+Connect $toLocal 'ReturnValue' $localParts 'InVec'
+$inBox = New-Call $MATH 'MakeVector' $true 1250 2050
+Add-Pin $inBox 'X' 'in' 'real' 'double'
+Add-Pin $inBox 'Y' 'in' 'real' 'double'
+Add-Pin $inBox 'Z' 'in' 'real' 'double'
+Add-Pin $inBox 'ReturnValue' 'out' 'struct' '' $VECTOR
+$cy = 1950
+foreach ($axis in 'X', 'Y', 'Z') {
+  $clamp = New-Call $MATH 'FClamp' $true 1030 $cy
+  Add-Pin $clamp 'Value' 'in' 'real' 'double'
+  Add-Pin $clamp 'Min' 'in' 'real' 'double' $null '-50.0'
+  Add-Pin $clamp 'Max' 'in' 'real' 'double' $null '50.0'
+  Add-Pin $clamp 'ReturnValue' 'out' 'real' 'double'
+  Connect $localParts $axis $clamp 'Value'
+  Connect $clamp 'ReturnValue' $inBox $axis
+  $cy += 130
+}
+$toWorld = New-Call $MATH 'TransformLocation' $true 1450 2050
+Add-Pin $toWorld 'T' 'in' 'struct' '' $TRANSFORM
+(Get-Pin $toWorld 'T') | Add-Member -NotePropertyName ConstRef -NotePropertyValue $true
+Add-Pin $toWorld 'Location' 'in' 'struct' '' $VECTOR
+Add-Pin $toWorld 'ReturnValue' 'out' 'struct' '' $VECTOR
+Connect $boxXf 'ReturnValue' $toWorld 'T'
+Connect $inBox 'ReturnValue' $toWorld 'Location'
+$place = New-Call $WIND_SCENE 'K2_SetWorldLocation' $false 1700 1850
+Add-Pin $place 'self' 'in' 'object' '' $WIND_SCENE
+Add-Pin $place 'NewLocation' 'in' 'struct' '' $VECTOR
+Add-Pin $place 'bSweep' 'in' 'bool' '' $null 'false'
+Add-Pin $place 'SweepHitResult' 'out' 'struct' '' $HIT
+Add-Pin $place 'bTeleport' 'in' 'bool' '' $null 'true'
+Connect (WindSoundGet 1500 1850) 'WindSound' $place 'self'
+Connect $toWorld 'ReturnValue' $place 'NewLocation'
+Connect $tick 'then' $place 'execute'
+Connect $place 'then' $on 'execute'
 Connect $on 'then' $inside 'execute'
 Connect $inside 'then' $add 'execute'
 Write-Graph 'BP_WindZone_EventGraph.txt'
