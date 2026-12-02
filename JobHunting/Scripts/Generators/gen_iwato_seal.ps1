@@ -6,6 +6,8 @@
 #   target = OpenGlow once the Iwato is Opened, else BaseGlow + taken x StepGlow
 #   Current eases to target (FInterpTo, speed 2.5); MPC_IwatoSeal's SealGlow = Current (M_IwatoSeal's emissive).
 #   Fade moves to 0 once Opened, else 1, at FadeSpeed per second; ChainFade = Fade (M_IwatoChain flares and crumbles).
+#   The first tick Opened (Broke not yet set): Broke; and more than 1.5 s into the level, BreakSound at the chains'
+#   crossing with BreakAtten, SE Volume x Master Volume (setup_iwato_sounds.py).
 if (-not $OutDir) { throw 'OutDir is required' }
 $lightGen = Get-Content -LiteralPath (Join-Path $(if ($PSScriptRoot) { ($GenDir = $PSScriptRoot) } else { $GenDir }) 'gen_heaven_light.ps1') -Encoding UTF8
 $cut = ($lightGen | Select-String -Pattern '^# ===== BP_LightBeam' | Select-Object -First 1).LineNumber - 1
@@ -97,4 +99,46 @@ Add-Pin $sendFade 'ParameterName' 'in' 'name' '' $null 'ChainFade'
 Add-Pin $sendFade 'ParameterValue' 'in' 'real' 'float'
 Connect $keepFade 'Output_Get' $sendFade 'ParameterValue'
 Connect $keepFade 'then' $sendFade 'execute'
+
+# The chain-break sound (2026-12-02, setup_iwato_sounds.py): once, the tick the Iwato is first seen Opened (Broke
+# set); played only more than 1.5 s into the level (as BP_Iwato's show), so a level entered with it already open is
+# quiet. At the chains' crossing (6.55 m up); SE Volume x Master Volume, like the other gimmick sounds.
+$SOUND_BASE = "/Script/CoreUObject.Class'/Script/Engine.SoundBase'"
+if (-not $VECTOR) { $VECTOR = "/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector'" }
+if (-not $STATICS) { throw 'STATICS missing from the helpers' }
+$openedNow = New-VarGet 'Opened' $IWATO 'bool' '' $null 2050 400
+Connect (Keeper 1900 400) 'Iwato' $openedNow 'self'
+$notBroke = MathCall 'Not_PreBool' @('A') 'bool' '' 'bool' '' 2050 500
+Connect (Bool 'Broke' 1900 500) 'Broke' $notBroke 'A'
+$fresh = New-Branch 2250 0
+Connect (Both $openedNow 'Opened' $notBroke 'ReturnValue' 'BooleanAND' 2200 450) 'ReturnValue' $fresh 'Condition'
+Connect $sendFade 'then' $fresh 'execute'
+$broke = SetSelf 'Broke' 'bool' 'true' 2500 0
+Connect $fresh 'then' $broke 'execute'
+$late = New-Branch 2750 0
+Connect (Op 'Greater' 'Greater_DoubleDouble' (Now 2550 300) 'ReturnValue' $null '1.5' 2700 300 'bool') 'ReturnValue' $late 'Condition'
+Connect $broke 'then' $late 'execute'
+$cast = GameInstance 3050 0
+Connect $late 'then' $cast 'execute'
+$ring = New-Call $STATICS 'PlaySoundAtLocation' $false 3500 0
+Add-Pin $ring 'Sound' 'in' 'object' '' $SOUND_BASE
+Add-Pin $ring 'Location' 'in' 'struct' '' $VECTOR
+Add-Pin $ring 'Rotation' 'in' 'struct' '' $ROTATOR '0, 0, 0'
+Add-Pin $ring 'VolumeMultiplier' 'in' 'real' 'float'
+Add-Pin $ring 'PitchMultiplier' 'in' 'real' 'float' $null '1.0'
+Add-Pin $ring 'StartTime' 'in' 'real' 'float' $null '0.0'
+Add-Pin $ring 'AttenuationSettings' 'in' 'object' '' "/Script/CoreUObject.Class'/Script/Engine.SoundAttenuation'"
+Connect (New-VarGet 'BreakSound' $null 'object' '' $SOUND_BASE 3300 250) 'BreakSound' $ring 'Sound'
+Connect (New-VarGet 'BreakAtten' $null 'object' '' "/Script/CoreUObject.Class'/Script/Engine.SoundAttenuation'" 3300 650) 'BreakAtten' $ring 'AttenuationSettings'
+$here = New-Call $ACTOR 'K2_GetActorLocation' $true 3050 350
+Add-Pin $here 'self' 'in' 'object' '' $ACTOR
+Add-Pin $here 'ReturnValue' 'out' 'struct' '' $VECTOR
+$up = New-Operator 'Add' 'Add_VectorVector' 'struct' '' 'struct' 3300 350
+foreach ($pin in 'A', 'B', 'ReturnValue') { (Get-Pin $up $pin).Obj = $VECTOR }
+(Get-Pin $up 'B').Default = '0, 0, 655'
+Connect $here 'ReturnValue' $up 'A'
+Connect $up 'ReturnValue' $ring 'Location'
+$vol = Op 'Multiply' 'Multiply_DoubleDouble' (GiGet $cast 'SE Volume' 'real' 'double' 3100 500) 'SE Volume' (GiGet $cast 'Master Volume' 'real' 'double' 3100 600) 'Master Volume' 3300 550
+Connect $vol 'ReturnValue' $ring 'VolumeMultiplier'
+Connect $cast 'then' $ring 'execute'
 Write-Graph 'BP_IwatoSeal_EventGraph.txt'
