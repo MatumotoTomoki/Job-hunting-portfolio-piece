@@ -1,0 +1,1980 @@
+Begin Object Class=/Script/UMG.CanvasPanel Name="Root" ExportPath="/Script/UMG.CanvasPanel'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Root'"
+   Begin Object Class=/Script/UMG.CanvasPanelSlot Name="CanvasPanelSlot_1" ExportPath="/Script/UMG.CanvasPanelSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Root.CanvasPanelSlot_1'"
+   End Object
+   Begin Object Class=/Script/UMG.CanvasPanelSlot Name="CanvasPanelSlot_2" ExportPath="/Script/UMG.CanvasPanelSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Root.CanvasPanelSlot_2'"
+   End Object
+   Begin Object Class=/Script/UMG.CanvasPanelSlot Name="CanvasPanelSlot_3" ExportPath="/Script/UMG.CanvasPanelSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Root.CanvasPanelSlot_3'"
+   End Object
+   Begin Object Name="CanvasPanelSlot_1" ExportPath="/Script/UMG.CanvasPanelSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Root.CanvasPanelSlot_1'"
+      LayoutData=(Anchors=(Minimum=(X=0.000000,Y=0.000000),Maximum=(X=1.000000,Y=1.000000)))
+      Parent="/Script/UMG.CanvasPanel'Root'"
+      Content="/Script/UMG.Image'Dim'"
+   End Object
+   Begin Object Name="CanvasPanelSlot_2" ExportPath="/Script/UMG.CanvasPanelSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Root.CanvasPanelSlot_2'"
+      LayoutData=(Offsets=(Left=0.000000,Top=0.000000,Right=1560.000000,Bottom=99.000000),Anchors=(Minimum=(X=0.500000,Y=0.500000),Maximum=(X=0.500000,Y=0.500000)),Alignment=(X=0.500000,Y=0.500000))
+      Parent="/Script/UMG.CanvasPanel'Root'"
+      Content="/Script/UMG.Image'Slit'"
+   End Object
+   Begin Object Name="CanvasPanelSlot_3" ExportPath="/Script/UMG.CanvasPanelSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Root.CanvasPanelSlot_3'"
+      LayoutData=(Offsets=(Left=0.000000,Top=0.000000,Right=1580.000000,Bottom=950.000000),Anchors=(Minimum=(X=0.500000,Y=0.500000),Maximum=(X=0.500000,Y=0.500000)),Alignment=(X=0.500000,Y=0.500000))
+      Parent="/Script/UMG.CanvasPanel'Root'"
+      Content="/Script/UMG.CanvasPanel'Tablet'"
+   End Object
+   Slots(0)="/Script/UMG.CanvasPanelSlot'CanvasPanelSlot_1'"
+   Slots(1)="/Script/UMG.CanvasPanelSlot'CanvasPanelSlot_2'"
+   Slots(2)="/Script/UMG.CanvasPanelSlot'CanvasPanelSlot_3'"
+   bExpandedInDesigner=True
+   DisplayLabel="Root"
+End Object
+Begin Object Class=/Script/UMGEditor.WidgetSlotPair Name="WidgetSlotPair_0" ExportPath="/Script/UMGEditor.WidgetSlotPair'/Engine/Transient.WidgetSlotPair_0'"
+   WidgetName="Root"
+End Object
+Begin Object Class=/Script/UMG.Image Name="Dim" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Dim'"
+   Brush=(ImageSize=(X=32.000000,Y=32.000000))
+   ColorAndOpacity=(R=0.002428,G=0.003677,B=0.009134,A=0.550000)
+   bIsVariable=True
+   DisplayLabel="Dim"
+End Object
+Begin Object Class=/Script/UMG.Image Name="Slit" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Slit'"
+   Brush=(ImageSize=(X=1560.000000,Y=99.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PauseSlit.T_PauseSlit'")
+   bIsVariable=True
+   Visibility=HitTestInvisible
+   RenderOpacity=0.000000
+   DisplayLabel="Slit"
+End Object
+Begin Object Class=/Script/UMG.CanvasPanel Name="Tablet" ExportPath="/Script/UMG.CanvasPanel'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Tablet'"
+   Begin Object Class=/Script/UMG.CanvasPanelSlot Name="CanvasPanelSlot_4" ExportPath="/Script/UMG.CanvasPanelSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Tablet.CanvasPanelSlot_4'"
+   End Object
+   Begin Object Class=/Script/UMG.CanvasPanelSlot Name="CanvasPanelSlot_5" ExportPath="/Script/UMG.CanvasPanelSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Tablet.CanvasPanelSlot_5'"
+   End Object
+   Begin Object Class=/Script/UMG.CanvasPanelSlot Name="CanvasPanelSlot_6" ExportPath="/Script/UMG.CanvasPanelSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Tablet.CanvasPanelSlot_6'"
+   End Object
+   Begin Object Class=/Script/UMG.CanvasPanelSlot Name="CanvasPanelSlot_7" ExportPath="/Script/UMG.CanvasPanelSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Tablet.CanvasPanelSlot_7'"
+   End Object
+   Begin Object Class=/Script/UMG.CanvasPanelSlot Name="CanvasPanelSlot_22" ExportPath="/Script/UMG.CanvasPanelSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Tablet.CanvasPanelSlot_22'"
+   End Object
+   Begin Object Class=/Script/UMG.CanvasPanelSlot Name="CanvasPanelSlot_136" ExportPath="/Script/UMG.CanvasPanelSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Tablet.CanvasPanelSlot_136'"
+   End Object
+   Begin Object Name="CanvasPanelSlot_4" ExportPath="/Script/UMG.CanvasPanelSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Tablet.CanvasPanelSlot_4'"
+      LayoutData=(Anchors=(Minimum=(X=0.000000,Y=0.000000),Maximum=(X=1.000000,Y=1.000000)))
+      Parent="/Script/UMG.CanvasPanel'Tablet'"
+      Content="/Script/UMG.Image'TabletArt'"
+   End Object
+   Begin Object Name="CanvasPanelSlot_5" ExportPath="/Script/UMG.CanvasPanelSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Tablet.CanvasPanelSlot_5'"
+      LayoutData=(Offsets=(Left=0.000000,Top=125.000000,Right=0.000000,Bottom=0.000000),Anchors=(Minimum=(X=0.500000,Y=0.000000),Maximum=(X=0.500000,Y=0.000000)),Alignment=(X=0.500000,Y=0.500000))
+      bAutoSize=True
+      Parent="/Script/UMG.CanvasPanel'Tablet'"
+      Content="/Script/UMG.TextBlock'TitleText'"
+   End Object
+   Begin Object Name="CanvasPanelSlot_6" ExportPath="/Script/UMG.CanvasPanelSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Tablet.CanvasPanelSlot_6'"
+      LayoutData=(Offsets=(Left=71.000000,Top=262.000000,Right=433.000000,Bottom=120.000000),Anchors=(Minimum=(X=0.000000,Y=0.000000),Maximum=(X=0.000000,Y=0.000000)),Alignment=(X=0.000000,Y=0.000000))
+      Parent="/Script/UMG.CanvasPanel'Tablet'"
+      Content="/Script/UMG.Image'Selection'"
+   End Object
+   Begin Object Name="CanvasPanelSlot_7" ExportPath="/Script/UMG.CanvasPanelSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Tablet.CanvasPanelSlot_7'"
+      LayoutData=(Offsets=(Left=95.000000,Top=205.000000,Right=385.000000,Bottom=567.000000),Anchors=(Minimum=(X=0.000000,Y=0.000000),Maximum=(X=0.000000,Y=0.000000)),Alignment=(X=0.000000,Y=0.000000))
+      Parent="/Script/UMG.CanvasPanel'Tablet'"
+      Content="/Script/UMG.VerticalBox'CategoryList'"
+   End Object
+   Begin Object Name="CanvasPanelSlot_22" ExportPath="/Script/UMG.CanvasPanelSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Tablet.CanvasPanelSlot_22'"
+      LayoutData=(Offsets=(Left=530.000000,Top=205.000000,Right=900.000000,Bottom=600.000000),Anchors=(Minimum=(X=0.000000,Y=0.000000),Maximum=(X=0.000000,Y=0.000000)),Alignment=(X=0.000000,Y=0.000000))
+      Parent="/Script/UMG.CanvasPanel'Tablet'"
+      Content="/Script/UMG.WidgetSwitcher'Pages'"
+   End Object
+   Begin Object Name="CanvasPanelSlot_136" ExportPath="/Script/UMG.CanvasPanelSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Tablet.CanvasPanelSlot_136'"
+      LayoutData=(Offsets=(Left=-120.000000,Top=-90.000000,Right=0.000000,Bottom=0.000000),Anchors=(Minimum=(X=1.000000,Y=1.000000),Maximum=(X=1.000000,Y=1.000000)),Alignment=(X=1.000000,Y=1.000000))
+      bAutoSize=True
+      Parent="/Script/UMG.CanvasPanel'Tablet'"
+      Content="/Script/UMG.TextBlock'KeyHint'"
+   End Object
+   Slots(0)="/Script/UMG.CanvasPanelSlot'CanvasPanelSlot_4'"
+   Slots(1)="/Script/UMG.CanvasPanelSlot'CanvasPanelSlot_5'"
+   Slots(2)="/Script/UMG.CanvasPanelSlot'CanvasPanelSlot_6'"
+   Slots(3)="/Script/UMG.CanvasPanelSlot'CanvasPanelSlot_7'"
+   Slots(4)="/Script/UMG.CanvasPanelSlot'CanvasPanelSlot_22'"
+   Slots(5)="/Script/UMG.CanvasPanelSlot'CanvasPanelSlot_136'"
+   bIsVariable=True
+   bExpandedInDesigner=True
+   DisplayLabel="Tablet"
+End Object
+Begin Object Class=/Script/UMG.Image Name="TabletArt" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.TabletArt'"
+   Brush=(ImageSize=(X=1580.000000,Y=950.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PauseTablet.T_PauseTablet'")
+   DisplayLabel="TabletArt"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="TitleText" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.TitleText'"
+   Text=NSLOCTEXT("PauseMenu", "A98E01B681BC41A28AE3C05C2BD001CD", "ポーズ")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseMincho.F_PauseMincho'",TypefaceFontName="Default",Size=45.000000,LetterSpacing=300)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   DisplayLabel="TitleText"
+End Object
+Begin Object Class=/Script/UMG.Image Name="Selection" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Selection'"
+   Brush=(ImageSize=(X=433.000000,Y=120.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PauseSelect.T_PauseSelect'")
+   bIsVariable=True
+   DisplayLabel="Selection"
+End Object
+Begin Object Class=/Script/UMG.VerticalBox Name="CategoryList" ExportPath="/Script/UMG.VerticalBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CategoryList'"
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_9" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CategoryList.VerticalBoxSlot_9'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_11" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CategoryList.VerticalBoxSlot_11'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_13" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CategoryList.VerticalBoxSlot_13'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_15" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CategoryList.VerticalBoxSlot_15'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_17" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CategoryList.VerticalBoxSlot_17'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_19" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CategoryList.VerticalBoxSlot_19'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_21" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CategoryList.VerticalBoxSlot_21'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_9" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CategoryList.VerticalBoxSlot_9'"
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=9.000000)
+      Parent="/Script/UMG.VerticalBox'CategoryList'"
+      Content="/Script/UMG.SizeBox'CatBox0'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_11" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CategoryList.VerticalBoxSlot_11'"
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=9.000000)
+      Parent="/Script/UMG.VerticalBox'CategoryList'"
+      Content="/Script/UMG.SizeBox'CatBox1'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_13" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CategoryList.VerticalBoxSlot_13'"
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=9.000000)
+      Parent="/Script/UMG.VerticalBox'CategoryList'"
+      Content="/Script/UMG.SizeBox'CatBox2'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_15" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CategoryList.VerticalBoxSlot_15'"
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=9.000000)
+      Parent="/Script/UMG.VerticalBox'CategoryList'"
+      Content="/Script/UMG.SizeBox'CatBox3'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_17" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CategoryList.VerticalBoxSlot_17'"
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=9.000000)
+      Parent="/Script/UMG.VerticalBox'CategoryList'"
+      Content="/Script/UMG.SizeBox'CatBox4'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_19" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CategoryList.VerticalBoxSlot_19'"
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=9.000000)
+      Parent="/Script/UMG.VerticalBox'CategoryList'"
+      Content="/Script/UMG.SizeBox'CatBox5'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_21" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CategoryList.VerticalBoxSlot_21'"
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=9.000000)
+      Parent="/Script/UMG.VerticalBox'CategoryList'"
+      Content="/Script/UMG.SizeBox'CatBox6'"
+   End Object
+   Slots(0)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_9'"
+   Slots(1)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_11'"
+   Slots(2)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_13'"
+   Slots(3)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_15'"
+   Slots(4)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_17'"
+   Slots(5)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_19'"
+   Slots(6)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_21'"
+   bIsVariable=True
+   bExpandedInDesigner=True
+   DisplayLabel="CategoryList"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="CatBox0" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CatBox0'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_8" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CatBox0.SizeBoxSlot_8'"
+   End Object
+   Begin Object Name="SizeBoxSlot_8" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CatBox0.SizeBoxSlot_8'"
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=56.000000,Top=0.000000,Right=0.000000,Bottom=0.000000)
+      Parent="/Script/UMG.SizeBox'CatBox0'"
+      Content="/Script/UMG.TextBlock'Cat0'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_8'"
+   bOverride_WidthOverride=True
+   WidthOverride=385.000000
+   bOverride_HeightOverride=True
+   HeightOverride=72.000000
+   bExpandedInDesigner=True
+   DisplayLabel="CatBox0"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="Cat0" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Cat0'"
+   Text=NSLOCTEXT("PauseMenu", "05505481EBDC465281853773743FD6C5", "ゲームに戻る")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Default",Size=24.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.046665,G=0.042311,B=0.059511,A=1.000000))
+   bIsVariable=True
+   DisplayLabel="Cat0"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="CatBox1" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CatBox1'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_10" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CatBox1.SizeBoxSlot_10'"
+   End Object
+   Begin Object Name="SizeBoxSlot_10" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CatBox1.SizeBoxSlot_10'"
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=56.000000,Top=0.000000,Right=0.000000,Bottom=0.000000)
+      Parent="/Script/UMG.SizeBox'CatBox1'"
+      Content="/Script/UMG.TextBlock'Cat1'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_10'"
+   bOverride_WidthOverride=True
+   WidthOverride=385.000000
+   bOverride_HeightOverride=True
+   HeightOverride=72.000000
+   bExpandedInDesigner=True
+   DisplayLabel="CatBox1"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="Cat1" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Cat1'"
+   Text=NSLOCTEXT("PauseMenu", "F1D49B21F6164D73A289F0EF78CD4324", "サウンド")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Default",Size=24.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.046665,G=0.042311,B=0.059511,A=1.000000))
+   bIsVariable=True
+   DisplayLabel="Cat1"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="CatBox2" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CatBox2'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_12" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CatBox2.SizeBoxSlot_12'"
+   End Object
+   Begin Object Name="SizeBoxSlot_12" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CatBox2.SizeBoxSlot_12'"
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=56.000000,Top=0.000000,Right=0.000000,Bottom=0.000000)
+      Parent="/Script/UMG.SizeBox'CatBox2'"
+      Content="/Script/UMG.TextBlock'Cat2'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_12'"
+   bOverride_WidthOverride=True
+   WidthOverride=385.000000
+   bOverride_HeightOverride=True
+   HeightOverride=72.000000
+   bExpandedInDesigner=True
+   DisplayLabel="CatBox2"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="Cat2" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Cat2'"
+   Text=NSLOCTEXT("PauseMenu", "D2DAB763740A4BD3A49BD779805983AE", "操作")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Default",Size=24.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.046665,G=0.042311,B=0.059511,A=1.000000))
+   bIsVariable=True
+   DisplayLabel="Cat2"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="CatBox3" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CatBox3'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_14" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CatBox3.SizeBoxSlot_14'"
+   End Object
+   Begin Object Name="SizeBoxSlot_14" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CatBox3.SizeBoxSlot_14'"
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=56.000000,Top=0.000000,Right=0.000000,Bottom=0.000000)
+      Parent="/Script/UMG.SizeBox'CatBox3'"
+      Content="/Script/UMG.TextBlock'Cat3'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_14'"
+   bOverride_WidthOverride=True
+   WidthOverride=385.000000
+   bOverride_HeightOverride=True
+   HeightOverride=72.000000
+   bExpandedInDesigner=True
+   DisplayLabel="CatBox3"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="Cat3" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Cat3'"
+   Text=NSLOCTEXT("PauseMenu", "6FAF55F15C89400D988157257E6984B7", "実績")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Default",Size=24.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.046665,G=0.042311,B=0.059511,A=1.000000))
+   bIsVariable=True
+   DisplayLabel="Cat3"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="CatBox4" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CatBox4'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_16" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CatBox4.SizeBoxSlot_16'"
+   End Object
+   Begin Object Name="SizeBoxSlot_16" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CatBox4.SizeBoxSlot_16'"
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=56.000000,Top=0.000000,Right=0.000000,Bottom=0.000000)
+      Parent="/Script/UMG.SizeBox'CatBox4'"
+      Content="/Script/UMG.TextBlock'Cat4'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_16'"
+   bOverride_WidthOverride=True
+   WidthOverride=385.000000
+   bOverride_HeightOverride=True
+   HeightOverride=72.000000
+   bExpandedInDesigner=True
+   DisplayLabel="CatBox4"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="Cat4" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Cat4'"
+   Text=NSLOCTEXT("PauseMenu", "DFD34972766D41A1B3456F85024CC7AA", "ステージをやり直す")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Default",Size=24.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.046665,G=0.042311,B=0.059511,A=1.000000))
+   bIsVariable=True
+   DisplayLabel="Cat4"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="CatBox5" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CatBox5'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_18" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CatBox5.SizeBoxSlot_18'"
+   End Object
+   Begin Object Name="SizeBoxSlot_18" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CatBox5.SizeBoxSlot_18'"
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=56.000000,Top=0.000000,Right=0.000000,Bottom=0.000000)
+      Parent="/Script/UMG.SizeBox'CatBox5'"
+      Content="/Script/UMG.TextBlock'Cat5'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_18'"
+   bOverride_WidthOverride=True
+   WidthOverride=385.000000
+   bOverride_HeightOverride=True
+   HeightOverride=72.000000
+   bExpandedInDesigner=True
+   DisplayLabel="CatBox5"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="Cat5" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Cat5'"
+   Text=NSLOCTEXT("PauseMenu", "5FE946CB609B40E6821D916DB9C87660", "タイトルへ戻る")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Default",Size=24.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.046665,G=0.042311,B=0.059511,A=1.000000))
+   bIsVariable=True
+   DisplayLabel="Cat5"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="CatBox6" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CatBox6'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_20" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CatBox6.SizeBoxSlot_20'"
+   End Object
+   Begin Object Name="SizeBoxSlot_20" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CatBox6.SizeBoxSlot_20'"
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=56.000000,Top=0.000000,Right=0.000000,Bottom=0.000000)
+      Parent="/Script/UMG.SizeBox'CatBox6'"
+      Content="/Script/UMG.TextBlock'Cat6'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_20'"
+   bOverride_WidthOverride=True
+   WidthOverride=385.000000
+   bOverride_HeightOverride=True
+   HeightOverride=72.000000
+   bExpandedInDesigner=True
+   DisplayLabel="CatBox6"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="Cat6" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Cat6'"
+   Text=NSLOCTEXT("PauseMenu", "2789687E91AA4D469A659088EBE879E5", "ゲームをやめる")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Default",Size=24.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.046665,G=0.042311,B=0.059511,A=1.000000))
+   bIsVariable=True
+   DisplayLabel="Cat6"
+End Object
+Begin Object Class=/Script/UMG.WidgetSwitcher Name="Pages" ExportPath="/Script/UMG.WidgetSwitcher'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Pages'"
+   Begin Object Class=/Script/UMG.WidgetSwitcherSlot Name="WidgetSwitcherSlot_25" ExportPath="/Script/UMG.WidgetSwitcherSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Pages.WidgetSwitcherSlot_25'"
+   End Object
+   Begin Object Class=/Script/UMG.WidgetSwitcherSlot Name="WidgetSwitcherSlot_81" ExportPath="/Script/UMG.WidgetSwitcherSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Pages.WidgetSwitcherSlot_81'"
+   End Object
+   Begin Object Class=/Script/UMG.WidgetSwitcherSlot Name="WidgetSwitcherSlot_116" ExportPath="/Script/UMG.WidgetSwitcherSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Pages.WidgetSwitcherSlot_116'"
+   End Object
+   Begin Object Class=/Script/UMG.WidgetSwitcherSlot Name="WidgetSwitcherSlot_123" ExportPath="/Script/UMG.WidgetSwitcherSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Pages.WidgetSwitcherSlot_123'"
+   End Object
+   Begin Object Class=/Script/UMG.WidgetSwitcherSlot Name="WidgetSwitcherSlot_135" ExportPath="/Script/UMG.WidgetSwitcherSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Pages.WidgetSwitcherSlot_135'"
+   End Object
+   Begin Object Name="WidgetSwitcherSlot_25" ExportPath="/Script/UMG.WidgetSwitcherSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Pages.WidgetSwitcherSlot_25'"
+      Parent="/Script/UMG.WidgetSwitcher'Pages'"
+      Content="/Script/UMG.VerticalBox'PageResume'"
+   End Object
+   Begin Object Name="WidgetSwitcherSlot_81" ExportPath="/Script/UMG.WidgetSwitcherSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Pages.WidgetSwitcherSlot_81'"
+      Parent="/Script/UMG.WidgetSwitcher'Pages'"
+      Content="/Script/UMG.VerticalBox'PageSound'"
+   End Object
+   Begin Object Name="WidgetSwitcherSlot_116" ExportPath="/Script/UMG.WidgetSwitcherSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Pages.WidgetSwitcherSlot_116'"
+      Parent="/Script/UMG.WidgetSwitcher'Pages'"
+      Content="/Script/UMG.VerticalBox'PageControl'"
+   End Object
+   Begin Object Name="WidgetSwitcherSlot_123" ExportPath="/Script/UMG.WidgetSwitcherSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Pages.WidgetSwitcherSlot_123'"
+      Parent="/Script/UMG.WidgetSwitcher'Pages'"
+      Content="/Script/UMG.VerticalBox'PageAch'"
+   End Object
+   Begin Object Name="WidgetSwitcherSlot_135" ExportPath="/Script/UMG.WidgetSwitcherSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.Pages.WidgetSwitcherSlot_135'"
+      Parent="/Script/UMG.WidgetSwitcher'Pages'"
+      Content="/Script/UMG.VerticalBox'PageConfirm'"
+   End Object
+   Slots(0)="/Script/UMG.WidgetSwitcherSlot'WidgetSwitcherSlot_25'"
+   Slots(1)="/Script/UMG.WidgetSwitcherSlot'WidgetSwitcherSlot_81'"
+   Slots(2)="/Script/UMG.WidgetSwitcherSlot'WidgetSwitcherSlot_116'"
+   Slots(3)="/Script/UMG.WidgetSwitcherSlot'WidgetSwitcherSlot_123'"
+   Slots(4)="/Script/UMG.WidgetSwitcherSlot'WidgetSwitcherSlot_135'"
+   ActiveWidgetIndex=1
+   bIsVariable=True
+   bExpandedInDesigner=True
+   DisplayLabel="Pages"
+End Object
+Begin Object Class=/Script/UMG.VerticalBox Name="PageResume" ExportPath="/Script/UMG.VerticalBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageResume'"
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_23" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageResume.VerticalBoxSlot_23'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_24" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageResume.VerticalBoxSlot_24'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_23" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageResume.VerticalBoxSlot_23'"
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=27.000000)
+      Parent="/Script/UMG.VerticalBox'PageResume'"
+      Content="/Script/UMG.TextBlock'HeadingResume'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_24" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageResume.VerticalBoxSlot_24'"
+      Parent="/Script/UMG.VerticalBox'PageResume'"
+      Content="/Script/UMG.TextBlock'BodyResume'"
+   End Object
+   Slots(0)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_23'"
+   Slots(1)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_24'"
+   bIsVariable=True
+   bExpandedInDesigner=True
+   DisplayLabel="PageResume"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="HeadingResume" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.HeadingResume'"
+   Text=NSLOCTEXT("PauseMenu", "3EF713731757434583D35F922FBB0461", "ゲームに戻る")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseMincho.F_PauseMincho'",TypefaceFontName="SemiBold",Size=36.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   DisplayLabel="HeadingResume"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="BodyResume" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.BodyResume'"
+   Text=NSLOCTEXT("PauseMenu", "48E2845398AA4050BF4351956F804422", "決定でそのまま続きから。Esc キーでもすぐ戻れます。")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Default",Size=22.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.090842,G=0.082283,B=0.111932,A=1.000000))
+   AutoWrapText=True
+   DisplayLabel="BodyResume"
+End Object
+Begin Object Class=/Script/UMG.VerticalBox Name="PageSound" ExportPath="/Script/UMG.VerticalBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageSound'"
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_26" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageSound.VerticalBoxSlot_26'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_44" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageSound.VerticalBoxSlot_44'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_62" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageSound.VerticalBoxSlot_62'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_80" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageSound.VerticalBoxSlot_80'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_26" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageSound.VerticalBoxSlot_26'"
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=27.000000)
+      Parent="/Script/UMG.VerticalBox'PageSound'"
+      Content="/Script/UMG.TextBlock'HeadingSound'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_44" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageSound.VerticalBoxSlot_44'"
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=18.000000)
+      Parent="/Script/UMG.VerticalBox'PageSound'"
+      Content="/Script/UMG.SizeBox'RowBoxMaster'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_62" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageSound.VerticalBoxSlot_62'"
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=18.000000)
+      Parent="/Script/UMG.VerticalBox'PageSound'"
+      Content="/Script/UMG.SizeBox'RowBoxBgm'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_80" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageSound.VerticalBoxSlot_80'"
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=18.000000)
+      Parent="/Script/UMG.VerticalBox'PageSound'"
+      Content="/Script/UMG.SizeBox'RowBoxSe'"
+   End Object
+   Slots(0)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_26'"
+   Slots(1)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_44'"
+   Slots(2)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_62'"
+   Slots(3)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_80'"
+   bIsVariable=True
+   bExpandedInDesigner=True
+   DisplayLabel="PageSound"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="HeadingSound" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.HeadingSound'"
+   Text=NSLOCTEXT("PauseMenu", "1C7A39D1436A439F948FAC7278317C09", "サウンド")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseMincho.F_PauseMincho'",TypefaceFontName="SemiBold",Size=36.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   DisplayLabel="HeadingSound"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="RowBoxMaster" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowBoxMaster'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_27" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowBoxMaster.SizeBoxSlot_27'"
+   End Object
+   Begin Object Name="SizeBoxSlot_27" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowBoxMaster.SizeBoxSlot_27'"
+      Parent="/Script/UMG.SizeBox'RowBoxMaster'"
+      Content="/Script/UMG.Overlay'RowOverlayMaster'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_27'"
+   bOverride_WidthOverride=True
+   WidthOverride=900.000000
+   bOverride_HeightOverride=True
+   HeightOverride=78.000000
+   bIsVariable=True
+   bExpandedInDesigner=True
+   DisplayLabel="RowBoxMaster"
+End Object
+Begin Object Class=/Script/UMG.Overlay Name="RowOverlayMaster" ExportPath="/Script/UMG.Overlay'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlayMaster'"
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_28" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlayMaster.OverlaySlot_28'"
+   End Object
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_29" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlayMaster.OverlaySlot_29'"
+   End Object
+   Begin Object Name="OverlaySlot_28" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlayMaster.OverlaySlot_28'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Fill
+      Parent="/Script/UMG.Overlay'RowOverlayMaster'"
+      Content="/Script/UMG.Image'RowMaster'"
+   End Object
+   Begin Object Name="OverlaySlot_29" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlayMaster.OverlaySlot_29'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=27.000000,Top=0.000000,Right=27.000000,Bottom=0.000000)
+      Parent="/Script/UMG.Overlay'RowOverlayMaster'"
+      Content="/Script/UMG.HorizontalBox'RowContentMaster'"
+   End Object
+   Slots(0)="/Script/UMG.OverlaySlot'OverlaySlot_28'"
+   Slots(1)="/Script/UMG.OverlaySlot'OverlaySlot_29'"
+   bExpandedInDesigner=True
+   DisplayLabel="RowOverlayMaster"
+End Object
+Begin Object Class=/Script/UMG.Image Name="RowMaster" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowMaster'"
+   Brush=(ImageSize=(X=96.000000,Y=78.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PauseRow.T_PauseRow'",DrawAs=Box,Margin=(Left=0.300000,Top=0.300000,Right=0.300000,Bottom=0.300000))
+   ColorAndOpacity=(R=0.863157,G=0.814847,B=0.701102,A=1.000000)
+   bIsVariable=True
+   DisplayLabel="RowMaster"
+End Object
+Begin Object Class=/Script/UMG.HorizontalBox Name="RowContentMaster" ExportPath="/Script/UMG.HorizontalBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentMaster'"
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_31" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentMaster.HorizontalBoxSlot_31'"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_35" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentMaster.HorizontalBoxSlot_35'"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_37" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentMaster.HorizontalBoxSlot_37'"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_41" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentMaster.HorizontalBoxSlot_41'"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_43" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentMaster.HorizontalBoxSlot_43'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_31" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentMaster.HorizontalBoxSlot_31'"
+      VerticalAlignment=VAlign_Center
+      Parent="/Script/UMG.HorizontalBox'RowContentMaster'"
+      Content="/Script/UMG.SizeBox'LabelBoxMaster'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_35" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentMaster.HorizontalBoxSlot_35'"
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=0.000000,Top=0.000000,Right=18.000000,Bottom=0.000000)
+      Parent="/Script/UMG.HorizontalBox'RowContentMaster'"
+      Content="/Script/UMG.SizeBox'CircleBoxMinusMaster'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_37" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentMaster.HorizontalBoxSlot_37'"
+      VerticalAlignment=VAlign_Center
+      Parent="/Script/UMG.HorizontalBox'RowContentMaster'"
+      Content="/Script/UMG.SizeBox'BarBoxMaster'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_41" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentMaster.HorizontalBoxSlot_41'"
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=18.000000,Top=0.000000,Right=0.000000,Bottom=0.000000)
+      Parent="/Script/UMG.HorizontalBox'RowContentMaster'"
+      Content="/Script/UMG.SizeBox'CircleBoxPlusMaster'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_43" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentMaster.HorizontalBoxSlot_43'"
+      VerticalAlignment=VAlign_Center
+      Size=(SizeRule=Fill)
+      HorizontalAlignment=HAlign_Right
+      Parent="/Script/UMG.HorizontalBox'RowContentMaster'"
+      Content="/Script/UMG.SizeBox'ValueBoxMaster'"
+   End Object
+   Slots(0)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_31'"
+   Slots(1)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_35'"
+   Slots(2)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_37'"
+   Slots(3)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_41'"
+   Slots(4)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_43'"
+   bExpandedInDesigner=True
+   DisplayLabel="RowContentMaster"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="LabelBoxMaster" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.LabelBoxMaster'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_30" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.LabelBoxMaster.SizeBoxSlot_30'"
+   End Object
+   Begin Object Name="SizeBoxSlot_30" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.LabelBoxMaster.SizeBoxSlot_30'"
+      Parent="/Script/UMG.SizeBox'LabelBoxMaster'"
+      Content="/Script/UMG.TextBlock'LabelMaster'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_30'"
+   bOverride_WidthOverride=True
+   WidthOverride=170.000000
+   bExpandedInDesigner=True
+   DisplayLabel="LabelBoxMaster"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="LabelMaster" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.LabelMaster'"
+   Text=NSLOCTEXT("PauseMenu", "CED6C921763C48FF85142581C7919A0F", "マスター")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=27.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   DisplayLabel="LabelMaster"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="CircleBoxMinusMaster" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxMinusMaster'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_34" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxMinusMaster.SizeBoxSlot_34'"
+   End Object
+   Begin Object Name="SizeBoxSlot_34" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxMinusMaster.SizeBoxSlot_34'"
+      Parent="/Script/UMG.SizeBox'CircleBoxMinusMaster'"
+      Content="/Script/UMG.Overlay'CircleMinusMaster'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_34'"
+   bOverride_WidthOverride=True
+   WidthOverride=48.000000
+   bOverride_HeightOverride=True
+   HeightOverride=48.000000
+   bExpandedInDesigner=True
+   DisplayLabel="CircleBoxMinusMaster"
+End Object
+Begin Object Class=/Script/UMG.Overlay Name="CircleMinusMaster" ExportPath="/Script/UMG.Overlay'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleMinusMaster'"
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_32" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleMinusMaster.OverlaySlot_32'"
+   End Object
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_33" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleMinusMaster.OverlaySlot_33'"
+   End Object
+   Begin Object Name="OverlaySlot_32" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleMinusMaster.OverlaySlot_32'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Fill
+      Parent="/Script/UMG.Overlay'CircleMinusMaster'"
+      Content="/Script/UMG.Image'CircleImgMinusMaster'"
+   End Object
+   Begin Object Name="OverlaySlot_33" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleMinusMaster.OverlaySlot_33'"
+      HorizontalAlignment=HAlign_Center
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=4.000000)
+      Parent="/Script/UMG.Overlay'CircleMinusMaster'"
+      Content="/Script/UMG.TextBlock'CircleTextMinusMaster'"
+   End Object
+   Slots(0)="/Script/UMG.OverlaySlot'OverlaySlot_32'"
+   Slots(1)="/Script/UMG.OverlaySlot'OverlaySlot_33'"
+   bExpandedInDesigner=True
+   DisplayLabel="CircleMinusMaster"
+End Object
+Begin Object Class=/Script/UMG.Image Name="CircleImgMinusMaster" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleImgMinusMaster'"
+   Brush=(ImageSize=(X=48.000000,Y=48.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PauseCircle.T_PauseCircle'")
+   ColorAndOpacity=(R=1.000000,G=1.000000,B=1.000000,A=1.000000)
+   DisplayLabel="CircleImgMinusMaster"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="CircleTextMinusMaster" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleTextMinusMaster'"
+   Text=NSLOCTEXT("PauseMenu", "3BCADF79BC354EC5B1CA23D9CDEE9AD0", "−")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=30.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   DisplayLabel="CircleTextMinusMaster"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="BarBoxMaster" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.BarBoxMaster'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_36" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.BarBoxMaster.SizeBoxSlot_36'"
+   End Object
+   Begin Object Name="SizeBoxSlot_36" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.BarBoxMaster.SizeBoxSlot_36'"
+      Parent="/Script/UMG.SizeBox'BarBoxMaster'"
+      Content="/Script/UMG.ProgressBar'BarMaster'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_36'"
+   bOverride_WidthOverride=True
+   WidthOverride=411.000000
+   bOverride_HeightOverride=True
+   HeightOverride=21.000000
+   bExpandedInDesigner=True
+   DisplayLabel="BarBoxMaster"
+End Object
+Begin Object Class=/Script/UMG.ProgressBar Name="BarMaster" ExportPath="/Script/UMG.ProgressBar'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.BarMaster'"
+   WidgetStyle=(BackgroundImage=(ImageSize=(X=411.000000,Y=21.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PausePipsOff.T_PausePipsOff'"),FillImage=(ImageSize=(X=411.000000,Y=21.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PausePipsOn.T_PausePipsOn'"),MarqueeImage=(ImageSize=(X=411.000000,Y=21.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PausePipsOn.T_PausePipsOn'"))
+   Percent=1.000000
+   FillColorAndOpacity=(R=1.000000,G=1.000000,B=1.000000,A=1.000000)
+   bIsVariable=True
+   DisplayLabel="BarMaster"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="CircleBoxPlusMaster" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxPlusMaster'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_40" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxPlusMaster.SizeBoxSlot_40'"
+   End Object
+   Begin Object Name="SizeBoxSlot_40" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxPlusMaster.SizeBoxSlot_40'"
+      Parent="/Script/UMG.SizeBox'CircleBoxPlusMaster'"
+      Content="/Script/UMG.Overlay'CirclePlusMaster'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_40'"
+   bOverride_WidthOverride=True
+   WidthOverride=48.000000
+   bOverride_HeightOverride=True
+   HeightOverride=48.000000
+   bExpandedInDesigner=True
+   DisplayLabel="CircleBoxPlusMaster"
+End Object
+Begin Object Class=/Script/UMG.Overlay Name="CirclePlusMaster" ExportPath="/Script/UMG.Overlay'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CirclePlusMaster'"
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_38" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CirclePlusMaster.OverlaySlot_38'"
+   End Object
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_39" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CirclePlusMaster.OverlaySlot_39'"
+   End Object
+   Begin Object Name="OverlaySlot_38" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CirclePlusMaster.OverlaySlot_38'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Fill
+      Parent="/Script/UMG.Overlay'CirclePlusMaster'"
+      Content="/Script/UMG.Image'CircleImgPlusMaster'"
+   End Object
+   Begin Object Name="OverlaySlot_39" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CirclePlusMaster.OverlaySlot_39'"
+      HorizontalAlignment=HAlign_Center
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=4.000000)
+      Parent="/Script/UMG.Overlay'CirclePlusMaster'"
+      Content="/Script/UMG.TextBlock'CircleTextPlusMaster'"
+   End Object
+   Slots(0)="/Script/UMG.OverlaySlot'OverlaySlot_38'"
+   Slots(1)="/Script/UMG.OverlaySlot'OverlaySlot_39'"
+   bExpandedInDesigner=True
+   DisplayLabel="CirclePlusMaster"
+End Object
+Begin Object Class=/Script/UMG.Image Name="CircleImgPlusMaster" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleImgPlusMaster'"
+   Brush=(ImageSize=(X=48.000000,Y=48.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PauseCircle.T_PauseCircle'")
+   ColorAndOpacity=(R=1.000000,G=1.000000,B=1.000000,A=1.000000)
+   DisplayLabel="CircleImgPlusMaster"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="CircleTextPlusMaster" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleTextPlusMaster'"
+   Text=NSLOCTEXT("PauseMenu", "BF7E5732366D4FC4990A5A69D9C0A03A", "＋")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=30.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   DisplayLabel="CircleTextPlusMaster"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="ValueBoxMaster" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ValueBoxMaster'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_42" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ValueBoxMaster.SizeBoxSlot_42'"
+   End Object
+   Begin Object Name="SizeBoxSlot_42" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ValueBoxMaster.SizeBoxSlot_42'"
+      Parent="/Script/UMG.SizeBox'ValueBoxMaster'"
+      Content="/Script/UMG.TextBlock'ValueMaster'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_42'"
+   bOverride_WidthOverride=True
+   WidthOverride=60.000000
+   bExpandedInDesigner=True
+   DisplayLabel="ValueBoxMaster"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="ValueMaster" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ValueMaster'"
+   Text=NSLOCTEXT("PauseMenu", "8D62ECC9A4A14A758973C8D5A3E090D6", "10")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=30.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   Justification=Right
+   bIsVariable=True
+   DisplayLabel="ValueMaster"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="RowBoxBgm" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowBoxBgm'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_45" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowBoxBgm.SizeBoxSlot_45'"
+   End Object
+   Begin Object Name="SizeBoxSlot_45" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowBoxBgm.SizeBoxSlot_45'"
+      Parent="/Script/UMG.SizeBox'RowBoxBgm'"
+      Content="/Script/UMG.Overlay'RowOverlayBgm'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_45'"
+   bOverride_WidthOverride=True
+   WidthOverride=900.000000
+   bOverride_HeightOverride=True
+   HeightOverride=78.000000
+   bIsVariable=True
+   bExpandedInDesigner=True
+   DisplayLabel="RowBoxBgm"
+End Object
+Begin Object Class=/Script/UMG.Overlay Name="RowOverlayBgm" ExportPath="/Script/UMG.Overlay'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlayBgm'"
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_46" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlayBgm.OverlaySlot_46'"
+   End Object
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_47" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlayBgm.OverlaySlot_47'"
+   End Object
+   Begin Object Name="OverlaySlot_46" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlayBgm.OverlaySlot_46'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Fill
+      Parent="/Script/UMG.Overlay'RowOverlayBgm'"
+      Content="/Script/UMG.Image'RowBgm'"
+   End Object
+   Begin Object Name="OverlaySlot_47" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlayBgm.OverlaySlot_47'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=27.000000,Top=0.000000,Right=27.000000,Bottom=0.000000)
+      Parent="/Script/UMG.Overlay'RowOverlayBgm'"
+      Content="/Script/UMG.HorizontalBox'RowContentBgm'"
+   End Object
+   Slots(0)="/Script/UMG.OverlaySlot'OverlaySlot_46'"
+   Slots(1)="/Script/UMG.OverlaySlot'OverlaySlot_47'"
+   bExpandedInDesigner=True
+   DisplayLabel="RowOverlayBgm"
+End Object
+Begin Object Class=/Script/UMG.Image Name="RowBgm" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowBgm'"
+   Brush=(ImageSize=(X=96.000000,Y=78.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PauseRow.T_PauseRow'",DrawAs=Box,Margin=(Left=0.300000,Top=0.300000,Right=0.300000,Bottom=0.300000))
+   ColorAndOpacity=(R=0.863157,G=0.814847,B=0.701102,A=1.000000)
+   bIsVariable=True
+   DisplayLabel="RowBgm"
+End Object
+Begin Object Class=/Script/UMG.HorizontalBox Name="RowContentBgm" ExportPath="/Script/UMG.HorizontalBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentBgm'"
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_49" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentBgm.HorizontalBoxSlot_49'"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_53" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentBgm.HorizontalBoxSlot_53'"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_55" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentBgm.HorizontalBoxSlot_55'"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_59" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentBgm.HorizontalBoxSlot_59'"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_61" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentBgm.HorizontalBoxSlot_61'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_49" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentBgm.HorizontalBoxSlot_49'"
+      VerticalAlignment=VAlign_Center
+      Parent="/Script/UMG.HorizontalBox'RowContentBgm'"
+      Content="/Script/UMG.SizeBox'LabelBoxBgm'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_53" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentBgm.HorizontalBoxSlot_53'"
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=0.000000,Top=0.000000,Right=18.000000,Bottom=0.000000)
+      Parent="/Script/UMG.HorizontalBox'RowContentBgm'"
+      Content="/Script/UMG.SizeBox'CircleBoxMinusBgm'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_55" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentBgm.HorizontalBoxSlot_55'"
+      VerticalAlignment=VAlign_Center
+      Parent="/Script/UMG.HorizontalBox'RowContentBgm'"
+      Content="/Script/UMG.SizeBox'BarBoxBgm'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_59" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentBgm.HorizontalBoxSlot_59'"
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=18.000000,Top=0.000000,Right=0.000000,Bottom=0.000000)
+      Parent="/Script/UMG.HorizontalBox'RowContentBgm'"
+      Content="/Script/UMG.SizeBox'CircleBoxPlusBgm'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_61" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentBgm.HorizontalBoxSlot_61'"
+      VerticalAlignment=VAlign_Center
+      Size=(SizeRule=Fill)
+      HorizontalAlignment=HAlign_Right
+      Parent="/Script/UMG.HorizontalBox'RowContentBgm'"
+      Content="/Script/UMG.SizeBox'ValueBoxBgm'"
+   End Object
+   Slots(0)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_49'"
+   Slots(1)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_53'"
+   Slots(2)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_55'"
+   Slots(3)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_59'"
+   Slots(4)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_61'"
+   bExpandedInDesigner=True
+   DisplayLabel="RowContentBgm"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="LabelBoxBgm" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.LabelBoxBgm'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_48" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.LabelBoxBgm.SizeBoxSlot_48'"
+   End Object
+   Begin Object Name="SizeBoxSlot_48" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.LabelBoxBgm.SizeBoxSlot_48'"
+      Parent="/Script/UMG.SizeBox'LabelBoxBgm'"
+      Content="/Script/UMG.TextBlock'LabelBgm'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_48'"
+   bOverride_WidthOverride=True
+   WidthOverride=170.000000
+   bExpandedInDesigner=True
+   DisplayLabel="LabelBoxBgm"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="LabelBgm" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.LabelBgm'"
+   Text=NSLOCTEXT("PauseMenu", "92C68A7BA70A453EA097CBDC75B609B4", "BGM")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=27.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   DisplayLabel="LabelBgm"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="CircleBoxMinusBgm" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxMinusBgm'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_52" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxMinusBgm.SizeBoxSlot_52'"
+   End Object
+   Begin Object Name="SizeBoxSlot_52" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxMinusBgm.SizeBoxSlot_52'"
+      Parent="/Script/UMG.SizeBox'CircleBoxMinusBgm'"
+      Content="/Script/UMG.Overlay'CircleMinusBgm'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_52'"
+   bOverride_WidthOverride=True
+   WidthOverride=48.000000
+   bOverride_HeightOverride=True
+   HeightOverride=48.000000
+   bExpandedInDesigner=True
+   DisplayLabel="CircleBoxMinusBgm"
+End Object
+Begin Object Class=/Script/UMG.Overlay Name="CircleMinusBgm" ExportPath="/Script/UMG.Overlay'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleMinusBgm'"
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_50" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleMinusBgm.OverlaySlot_50'"
+   End Object
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_51" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleMinusBgm.OverlaySlot_51'"
+   End Object
+   Begin Object Name="OverlaySlot_50" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleMinusBgm.OverlaySlot_50'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Fill
+      Parent="/Script/UMG.Overlay'CircleMinusBgm'"
+      Content="/Script/UMG.Image'CircleImgMinusBgm'"
+   End Object
+   Begin Object Name="OverlaySlot_51" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleMinusBgm.OverlaySlot_51'"
+      HorizontalAlignment=HAlign_Center
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=4.000000)
+      Parent="/Script/UMG.Overlay'CircleMinusBgm'"
+      Content="/Script/UMG.TextBlock'CircleTextMinusBgm'"
+   End Object
+   Slots(0)="/Script/UMG.OverlaySlot'OverlaySlot_50'"
+   Slots(1)="/Script/UMG.OverlaySlot'OverlaySlot_51'"
+   bExpandedInDesigner=True
+   DisplayLabel="CircleMinusBgm"
+End Object
+Begin Object Class=/Script/UMG.Image Name="CircleImgMinusBgm" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleImgMinusBgm'"
+   Brush=(ImageSize=(X=48.000000,Y=48.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PauseCircle.T_PauseCircle'")
+   ColorAndOpacity=(R=1.000000,G=1.000000,B=1.000000,A=1.000000)
+   DisplayLabel="CircleImgMinusBgm"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="CircleTextMinusBgm" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleTextMinusBgm'"
+   Text=NSLOCTEXT("PauseMenu", "51B8EC70DC284802B8D33C60189AD86A", "−")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=30.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   DisplayLabel="CircleTextMinusBgm"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="BarBoxBgm" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.BarBoxBgm'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_54" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.BarBoxBgm.SizeBoxSlot_54'"
+   End Object
+   Begin Object Name="SizeBoxSlot_54" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.BarBoxBgm.SizeBoxSlot_54'"
+      Parent="/Script/UMG.SizeBox'BarBoxBgm'"
+      Content="/Script/UMG.ProgressBar'BarBgm'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_54'"
+   bOverride_WidthOverride=True
+   WidthOverride=411.000000
+   bOverride_HeightOverride=True
+   HeightOverride=21.000000
+   bExpandedInDesigner=True
+   DisplayLabel="BarBoxBgm"
+End Object
+Begin Object Class=/Script/UMG.ProgressBar Name="BarBgm" ExportPath="/Script/UMG.ProgressBar'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.BarBgm'"
+   WidgetStyle=(BackgroundImage=(ImageSize=(X=411.000000,Y=21.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PausePipsOff.T_PausePipsOff'"),FillImage=(ImageSize=(X=411.000000,Y=21.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PausePipsOn.T_PausePipsOn'"),MarqueeImage=(ImageSize=(X=411.000000,Y=21.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PausePipsOn.T_PausePipsOn'"))
+   Percent=0.700000
+   FillColorAndOpacity=(R=1.000000,G=1.000000,B=1.000000,A=1.000000)
+   bIsVariable=True
+   DisplayLabel="BarBgm"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="CircleBoxPlusBgm" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxPlusBgm'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_58" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxPlusBgm.SizeBoxSlot_58'"
+   End Object
+   Begin Object Name="SizeBoxSlot_58" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxPlusBgm.SizeBoxSlot_58'"
+      Parent="/Script/UMG.SizeBox'CircleBoxPlusBgm'"
+      Content="/Script/UMG.Overlay'CirclePlusBgm'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_58'"
+   bOverride_WidthOverride=True
+   WidthOverride=48.000000
+   bOverride_HeightOverride=True
+   HeightOverride=48.000000
+   bExpandedInDesigner=True
+   DisplayLabel="CircleBoxPlusBgm"
+End Object
+Begin Object Class=/Script/UMG.Overlay Name="CirclePlusBgm" ExportPath="/Script/UMG.Overlay'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CirclePlusBgm'"
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_56" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CirclePlusBgm.OverlaySlot_56'"
+   End Object
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_57" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CirclePlusBgm.OverlaySlot_57'"
+   End Object
+   Begin Object Name="OverlaySlot_56" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CirclePlusBgm.OverlaySlot_56'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Fill
+      Parent="/Script/UMG.Overlay'CirclePlusBgm'"
+      Content="/Script/UMG.Image'CircleImgPlusBgm'"
+   End Object
+   Begin Object Name="OverlaySlot_57" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CirclePlusBgm.OverlaySlot_57'"
+      HorizontalAlignment=HAlign_Center
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=4.000000)
+      Parent="/Script/UMG.Overlay'CirclePlusBgm'"
+      Content="/Script/UMG.TextBlock'CircleTextPlusBgm'"
+   End Object
+   Slots(0)="/Script/UMG.OverlaySlot'OverlaySlot_56'"
+   Slots(1)="/Script/UMG.OverlaySlot'OverlaySlot_57'"
+   bExpandedInDesigner=True
+   DisplayLabel="CirclePlusBgm"
+End Object
+Begin Object Class=/Script/UMG.Image Name="CircleImgPlusBgm" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleImgPlusBgm'"
+   Brush=(ImageSize=(X=48.000000,Y=48.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PauseCircle.T_PauseCircle'")
+   ColorAndOpacity=(R=1.000000,G=1.000000,B=1.000000,A=1.000000)
+   DisplayLabel="CircleImgPlusBgm"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="CircleTextPlusBgm" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleTextPlusBgm'"
+   Text=NSLOCTEXT("PauseMenu", "B3A1799D59BA41DAA5F05A743A640FAD", "＋")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=30.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   DisplayLabel="CircleTextPlusBgm"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="ValueBoxBgm" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ValueBoxBgm'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_60" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ValueBoxBgm.SizeBoxSlot_60'"
+   End Object
+   Begin Object Name="SizeBoxSlot_60" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ValueBoxBgm.SizeBoxSlot_60'"
+      Parent="/Script/UMG.SizeBox'ValueBoxBgm'"
+      Content="/Script/UMG.TextBlock'ValueBgm'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_60'"
+   bOverride_WidthOverride=True
+   WidthOverride=60.000000
+   bExpandedInDesigner=True
+   DisplayLabel="ValueBoxBgm"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="ValueBgm" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ValueBgm'"
+   Text=NSLOCTEXT("PauseMenu", "5E3E0EAAE879491AAEE4718A458BCC50", "7")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=30.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   Justification=Right
+   bIsVariable=True
+   DisplayLabel="ValueBgm"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="RowBoxSe" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowBoxSe'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_63" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowBoxSe.SizeBoxSlot_63'"
+   End Object
+   Begin Object Name="SizeBoxSlot_63" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowBoxSe.SizeBoxSlot_63'"
+      Parent="/Script/UMG.SizeBox'RowBoxSe'"
+      Content="/Script/UMG.Overlay'RowOverlaySe'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_63'"
+   bOverride_WidthOverride=True
+   WidthOverride=900.000000
+   bOverride_HeightOverride=True
+   HeightOverride=78.000000
+   bIsVariable=True
+   bExpandedInDesigner=True
+   DisplayLabel="RowBoxSe"
+End Object
+Begin Object Class=/Script/UMG.Overlay Name="RowOverlaySe" ExportPath="/Script/UMG.Overlay'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlaySe'"
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_64" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlaySe.OverlaySlot_64'"
+   End Object
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_65" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlaySe.OverlaySlot_65'"
+   End Object
+   Begin Object Name="OverlaySlot_64" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlaySe.OverlaySlot_64'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Fill
+      Parent="/Script/UMG.Overlay'RowOverlaySe'"
+      Content="/Script/UMG.Image'RowSe'"
+   End Object
+   Begin Object Name="OverlaySlot_65" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlaySe.OverlaySlot_65'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=27.000000,Top=0.000000,Right=27.000000,Bottom=0.000000)
+      Parent="/Script/UMG.Overlay'RowOverlaySe'"
+      Content="/Script/UMG.HorizontalBox'RowContentSe'"
+   End Object
+   Slots(0)="/Script/UMG.OverlaySlot'OverlaySlot_64'"
+   Slots(1)="/Script/UMG.OverlaySlot'OverlaySlot_65'"
+   bExpandedInDesigner=True
+   DisplayLabel="RowOverlaySe"
+End Object
+Begin Object Class=/Script/UMG.Image Name="RowSe" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowSe'"
+   Brush=(ImageSize=(X=96.000000,Y=78.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PauseRow.T_PauseRow'",DrawAs=Box,Margin=(Left=0.300000,Top=0.300000,Right=0.300000,Bottom=0.300000))
+   ColorAndOpacity=(R=0.863157,G=0.814847,B=0.701102,A=1.000000)
+   bIsVariable=True
+   DisplayLabel="RowSe"
+End Object
+Begin Object Class=/Script/UMG.HorizontalBox Name="RowContentSe" ExportPath="/Script/UMG.HorizontalBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentSe'"
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_67" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentSe.HorizontalBoxSlot_67'"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_71" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentSe.HorizontalBoxSlot_71'"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_73" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentSe.HorizontalBoxSlot_73'"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_77" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentSe.HorizontalBoxSlot_77'"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_79" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentSe.HorizontalBoxSlot_79'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_67" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentSe.HorizontalBoxSlot_67'"
+      VerticalAlignment=VAlign_Center
+      Parent="/Script/UMG.HorizontalBox'RowContentSe'"
+      Content="/Script/UMG.SizeBox'LabelBoxSe'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_71" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentSe.HorizontalBoxSlot_71'"
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=0.000000,Top=0.000000,Right=18.000000,Bottom=0.000000)
+      Parent="/Script/UMG.HorizontalBox'RowContentSe'"
+      Content="/Script/UMG.SizeBox'CircleBoxMinusSe'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_73" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentSe.HorizontalBoxSlot_73'"
+      VerticalAlignment=VAlign_Center
+      Parent="/Script/UMG.HorizontalBox'RowContentSe'"
+      Content="/Script/UMG.SizeBox'BarBoxSe'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_77" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentSe.HorizontalBoxSlot_77'"
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=18.000000,Top=0.000000,Right=0.000000,Bottom=0.000000)
+      Parent="/Script/UMG.HorizontalBox'RowContentSe'"
+      Content="/Script/UMG.SizeBox'CircleBoxPlusSe'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_79" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentSe.HorizontalBoxSlot_79'"
+      VerticalAlignment=VAlign_Center
+      Size=(SizeRule=Fill)
+      HorizontalAlignment=HAlign_Right
+      Parent="/Script/UMG.HorizontalBox'RowContentSe'"
+      Content="/Script/UMG.SizeBox'ValueBoxSe'"
+   End Object
+   Slots(0)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_67'"
+   Slots(1)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_71'"
+   Slots(2)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_73'"
+   Slots(3)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_77'"
+   Slots(4)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_79'"
+   bExpandedInDesigner=True
+   DisplayLabel="RowContentSe"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="LabelBoxSe" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.LabelBoxSe'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_66" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.LabelBoxSe.SizeBoxSlot_66'"
+   End Object
+   Begin Object Name="SizeBoxSlot_66" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.LabelBoxSe.SizeBoxSlot_66'"
+      Parent="/Script/UMG.SizeBox'LabelBoxSe'"
+      Content="/Script/UMG.TextBlock'LabelSe'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_66'"
+   bOverride_WidthOverride=True
+   WidthOverride=170.000000
+   bExpandedInDesigner=True
+   DisplayLabel="LabelBoxSe"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="LabelSe" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.LabelSe'"
+   Text=NSLOCTEXT("PauseMenu", "8BE38AE065FC485AB67133F32CDA421F", "SE")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=27.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   DisplayLabel="LabelSe"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="CircleBoxMinusSe" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxMinusSe'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_70" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxMinusSe.SizeBoxSlot_70'"
+   End Object
+   Begin Object Name="SizeBoxSlot_70" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxMinusSe.SizeBoxSlot_70'"
+      Parent="/Script/UMG.SizeBox'CircleBoxMinusSe'"
+      Content="/Script/UMG.Overlay'CircleMinusSe'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_70'"
+   bOverride_WidthOverride=True
+   WidthOverride=48.000000
+   bOverride_HeightOverride=True
+   HeightOverride=48.000000
+   bExpandedInDesigner=True
+   DisplayLabel="CircleBoxMinusSe"
+End Object
+Begin Object Class=/Script/UMG.Overlay Name="CircleMinusSe" ExportPath="/Script/UMG.Overlay'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleMinusSe'"
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_68" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleMinusSe.OverlaySlot_68'"
+   End Object
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_69" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleMinusSe.OverlaySlot_69'"
+   End Object
+   Begin Object Name="OverlaySlot_68" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleMinusSe.OverlaySlot_68'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Fill
+      Parent="/Script/UMG.Overlay'CircleMinusSe'"
+      Content="/Script/UMG.Image'CircleImgMinusSe'"
+   End Object
+   Begin Object Name="OverlaySlot_69" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleMinusSe.OverlaySlot_69'"
+      HorizontalAlignment=HAlign_Center
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=4.000000)
+      Parent="/Script/UMG.Overlay'CircleMinusSe'"
+      Content="/Script/UMG.TextBlock'CircleTextMinusSe'"
+   End Object
+   Slots(0)="/Script/UMG.OverlaySlot'OverlaySlot_68'"
+   Slots(1)="/Script/UMG.OverlaySlot'OverlaySlot_69'"
+   bExpandedInDesigner=True
+   DisplayLabel="CircleMinusSe"
+End Object
+Begin Object Class=/Script/UMG.Image Name="CircleImgMinusSe" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleImgMinusSe'"
+   Brush=(ImageSize=(X=48.000000,Y=48.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PauseCircle.T_PauseCircle'")
+   ColorAndOpacity=(R=1.000000,G=1.000000,B=1.000000,A=1.000000)
+   DisplayLabel="CircleImgMinusSe"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="CircleTextMinusSe" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleTextMinusSe'"
+   Text=NSLOCTEXT("PauseMenu", "B5813FE2E1BB4B9C8499BABE2A158042", "−")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=30.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   DisplayLabel="CircleTextMinusSe"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="BarBoxSe" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.BarBoxSe'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_72" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.BarBoxSe.SizeBoxSlot_72'"
+   End Object
+   Begin Object Name="SizeBoxSlot_72" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.BarBoxSe.SizeBoxSlot_72'"
+      Parent="/Script/UMG.SizeBox'BarBoxSe'"
+      Content="/Script/UMG.ProgressBar'BarSe'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_72'"
+   bOverride_WidthOverride=True
+   WidthOverride=411.000000
+   bOverride_HeightOverride=True
+   HeightOverride=21.000000
+   bExpandedInDesigner=True
+   DisplayLabel="BarBoxSe"
+End Object
+Begin Object Class=/Script/UMG.ProgressBar Name="BarSe" ExportPath="/Script/UMG.ProgressBar'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.BarSe'"
+   WidgetStyle=(BackgroundImage=(ImageSize=(X=411.000000,Y=21.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PausePipsOff.T_PausePipsOff'"),FillImage=(ImageSize=(X=411.000000,Y=21.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PausePipsOn.T_PausePipsOn'"),MarqueeImage=(ImageSize=(X=411.000000,Y=21.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PausePipsOn.T_PausePipsOn'"))
+   Percent=0.800000
+   FillColorAndOpacity=(R=1.000000,G=1.000000,B=1.000000,A=1.000000)
+   bIsVariable=True
+   DisplayLabel="BarSe"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="CircleBoxPlusSe" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxPlusSe'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_76" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxPlusSe.SizeBoxSlot_76'"
+   End Object
+   Begin Object Name="SizeBoxSlot_76" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxPlusSe.SizeBoxSlot_76'"
+      Parent="/Script/UMG.SizeBox'CircleBoxPlusSe'"
+      Content="/Script/UMG.Overlay'CirclePlusSe'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_76'"
+   bOverride_WidthOverride=True
+   WidthOverride=48.000000
+   bOverride_HeightOverride=True
+   HeightOverride=48.000000
+   bExpandedInDesigner=True
+   DisplayLabel="CircleBoxPlusSe"
+End Object
+Begin Object Class=/Script/UMG.Overlay Name="CirclePlusSe" ExportPath="/Script/UMG.Overlay'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CirclePlusSe'"
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_74" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CirclePlusSe.OverlaySlot_74'"
+   End Object
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_75" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CirclePlusSe.OverlaySlot_75'"
+   End Object
+   Begin Object Name="OverlaySlot_74" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CirclePlusSe.OverlaySlot_74'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Fill
+      Parent="/Script/UMG.Overlay'CirclePlusSe'"
+      Content="/Script/UMG.Image'CircleImgPlusSe'"
+   End Object
+   Begin Object Name="OverlaySlot_75" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CirclePlusSe.OverlaySlot_75'"
+      HorizontalAlignment=HAlign_Center
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=4.000000)
+      Parent="/Script/UMG.Overlay'CirclePlusSe'"
+      Content="/Script/UMG.TextBlock'CircleTextPlusSe'"
+   End Object
+   Slots(0)="/Script/UMG.OverlaySlot'OverlaySlot_74'"
+   Slots(1)="/Script/UMG.OverlaySlot'OverlaySlot_75'"
+   bExpandedInDesigner=True
+   DisplayLabel="CirclePlusSe"
+End Object
+Begin Object Class=/Script/UMG.Image Name="CircleImgPlusSe" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleImgPlusSe'"
+   Brush=(ImageSize=(X=48.000000,Y=48.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PauseCircle.T_PauseCircle'")
+   ColorAndOpacity=(R=1.000000,G=1.000000,B=1.000000,A=1.000000)
+   DisplayLabel="CircleImgPlusSe"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="CircleTextPlusSe" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleTextPlusSe'"
+   Text=NSLOCTEXT("PauseMenu", "16BDAADD97404D1DBF80279007E1FE92", "＋")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=30.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   DisplayLabel="CircleTextPlusSe"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="ValueBoxSe" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ValueBoxSe'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_78" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ValueBoxSe.SizeBoxSlot_78'"
+   End Object
+   Begin Object Name="SizeBoxSlot_78" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ValueBoxSe.SizeBoxSlot_78'"
+      Parent="/Script/UMG.SizeBox'ValueBoxSe'"
+      Content="/Script/UMG.TextBlock'ValueSe'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_78'"
+   bOverride_WidthOverride=True
+   WidthOverride=60.000000
+   bExpandedInDesigner=True
+   DisplayLabel="ValueBoxSe"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="ValueSe" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ValueSe'"
+   Text=NSLOCTEXT("PauseMenu", "43A59BF18A1F4B03AC374F87EE97A797", "8")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=30.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   Justification=Right
+   bIsVariable=True
+   DisplayLabel="ValueSe"
+End Object
+Begin Object Class=/Script/UMG.VerticalBox Name="PageControl" ExportPath="/Script/UMG.VerticalBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageControl'"
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_82" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageControl.VerticalBoxSlot_82'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_100" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageControl.VerticalBoxSlot_100'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_114" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageControl.VerticalBoxSlot_114'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_115" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageControl.VerticalBoxSlot_115'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_82" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageControl.VerticalBoxSlot_82'"
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=27.000000)
+      Parent="/Script/UMG.VerticalBox'PageControl'"
+      Content="/Script/UMG.TextBlock'HeadingControl'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_100" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageControl.VerticalBoxSlot_100'"
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=18.000000)
+      Parent="/Script/UMG.VerticalBox'PageControl'"
+      Content="/Script/UMG.SizeBox'RowBoxCamera'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_114" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageControl.VerticalBoxSlot_114'"
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=18.000000)
+      Parent="/Script/UMG.VerticalBox'PageControl'"
+      Content="/Script/UMG.SizeBox'RowBoxGrab'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_115" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageControl.VerticalBoxSlot_115'"
+      Parent="/Script/UMG.VerticalBox'PageControl'"
+      Content="/Script/UMG.TextBlock'BodyGrab'"
+   End Object
+   Slots(0)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_82'"
+   Slots(1)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_100'"
+   Slots(2)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_114'"
+   Slots(3)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_115'"
+   bIsVariable=True
+   bExpandedInDesigner=True
+   DisplayLabel="PageControl"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="HeadingControl" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.HeadingControl'"
+   Text=NSLOCTEXT("PauseMenu", "38E1347A25C14F8F83FEA2250D57FCCC", "操作")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseMincho.F_PauseMincho'",TypefaceFontName="SemiBold",Size=36.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   DisplayLabel="HeadingControl"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="RowBoxCamera" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowBoxCamera'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_83" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowBoxCamera.SizeBoxSlot_83'"
+   End Object
+   Begin Object Name="SizeBoxSlot_83" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowBoxCamera.SizeBoxSlot_83'"
+      Parent="/Script/UMG.SizeBox'RowBoxCamera'"
+      Content="/Script/UMG.Overlay'RowOverlayCamera'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_83'"
+   bOverride_WidthOverride=True
+   WidthOverride=900.000000
+   bOverride_HeightOverride=True
+   HeightOverride=78.000000
+   bIsVariable=True
+   bExpandedInDesigner=True
+   DisplayLabel="RowBoxCamera"
+End Object
+Begin Object Class=/Script/UMG.Overlay Name="RowOverlayCamera" ExportPath="/Script/UMG.Overlay'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlayCamera'"
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_84" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlayCamera.OverlaySlot_84'"
+   End Object
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_85" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlayCamera.OverlaySlot_85'"
+   End Object
+   Begin Object Name="OverlaySlot_84" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlayCamera.OverlaySlot_84'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Fill
+      Parent="/Script/UMG.Overlay'RowOverlayCamera'"
+      Content="/Script/UMG.Image'RowCamera'"
+   End Object
+   Begin Object Name="OverlaySlot_85" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlayCamera.OverlaySlot_85'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=27.000000,Top=0.000000,Right=27.000000,Bottom=0.000000)
+      Parent="/Script/UMG.Overlay'RowOverlayCamera'"
+      Content="/Script/UMG.HorizontalBox'RowContentCamera'"
+   End Object
+   Slots(0)="/Script/UMG.OverlaySlot'OverlaySlot_84'"
+   Slots(1)="/Script/UMG.OverlaySlot'OverlaySlot_85'"
+   bExpandedInDesigner=True
+   DisplayLabel="RowOverlayCamera"
+End Object
+Begin Object Class=/Script/UMG.Image Name="RowCamera" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowCamera'"
+   Brush=(ImageSize=(X=96.000000,Y=78.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PauseRow.T_PauseRow'",DrawAs=Box,Margin=(Left=0.300000,Top=0.300000,Right=0.300000,Bottom=0.300000))
+   ColorAndOpacity=(R=0.863157,G=0.814847,B=0.701102,A=1.000000)
+   bIsVariable=True
+   DisplayLabel="RowCamera"
+End Object
+Begin Object Class=/Script/UMG.HorizontalBox Name="RowContentCamera" ExportPath="/Script/UMG.HorizontalBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentCamera'"
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_87" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentCamera.HorizontalBoxSlot_87'"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_91" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentCamera.HorizontalBoxSlot_91'"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_93" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentCamera.HorizontalBoxSlot_93'"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_97" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentCamera.HorizontalBoxSlot_97'"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_99" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentCamera.HorizontalBoxSlot_99'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_87" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentCamera.HorizontalBoxSlot_87'"
+      VerticalAlignment=VAlign_Center
+      Parent="/Script/UMG.HorizontalBox'RowContentCamera'"
+      Content="/Script/UMG.SizeBox'LabelBoxCamera'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_91" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentCamera.HorizontalBoxSlot_91'"
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=0.000000,Top=0.000000,Right=18.000000,Bottom=0.000000)
+      Parent="/Script/UMG.HorizontalBox'RowContentCamera'"
+      Content="/Script/UMG.SizeBox'CircleBoxMinusCamera'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_93" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentCamera.HorizontalBoxSlot_93'"
+      VerticalAlignment=VAlign_Center
+      Parent="/Script/UMG.HorizontalBox'RowContentCamera'"
+      Content="/Script/UMG.SizeBox'BarBoxCamera'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_97" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentCamera.HorizontalBoxSlot_97'"
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=18.000000,Top=0.000000,Right=0.000000,Bottom=0.000000)
+      Parent="/Script/UMG.HorizontalBox'RowContentCamera'"
+      Content="/Script/UMG.SizeBox'CircleBoxPlusCamera'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_99" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentCamera.HorizontalBoxSlot_99'"
+      VerticalAlignment=VAlign_Center
+      Size=(SizeRule=Fill)
+      HorizontalAlignment=HAlign_Right
+      Parent="/Script/UMG.HorizontalBox'RowContentCamera'"
+      Content="/Script/UMG.SizeBox'ValueBoxCamera'"
+   End Object
+   Slots(0)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_87'"
+   Slots(1)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_91'"
+   Slots(2)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_93'"
+   Slots(3)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_97'"
+   Slots(4)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_99'"
+   bExpandedInDesigner=True
+   DisplayLabel="RowContentCamera"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="LabelBoxCamera" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.LabelBoxCamera'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_86" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.LabelBoxCamera.SizeBoxSlot_86'"
+   End Object
+   Begin Object Name="SizeBoxSlot_86" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.LabelBoxCamera.SizeBoxSlot_86'"
+      Parent="/Script/UMG.SizeBox'LabelBoxCamera'"
+      Content="/Script/UMG.TextBlock'LabelCamera'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_86'"
+   bOverride_WidthOverride=True
+   WidthOverride=170.000000
+   bExpandedInDesigner=True
+   DisplayLabel="LabelBoxCamera"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="LabelCamera" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.LabelCamera'"
+   Text=NSLOCTEXT("PauseMenu", "70F5D0C35BCC4095B2E9FFDAF291726F", "カメラ感度")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=27.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   DisplayLabel="LabelCamera"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="CircleBoxMinusCamera" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxMinusCamera'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_90" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxMinusCamera.SizeBoxSlot_90'"
+   End Object
+   Begin Object Name="SizeBoxSlot_90" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxMinusCamera.SizeBoxSlot_90'"
+      Parent="/Script/UMG.SizeBox'CircleBoxMinusCamera'"
+      Content="/Script/UMG.Overlay'CircleMinusCamera'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_90'"
+   bOverride_WidthOverride=True
+   WidthOverride=48.000000
+   bOverride_HeightOverride=True
+   HeightOverride=48.000000
+   bExpandedInDesigner=True
+   DisplayLabel="CircleBoxMinusCamera"
+End Object
+Begin Object Class=/Script/UMG.Overlay Name="CircleMinusCamera" ExportPath="/Script/UMG.Overlay'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleMinusCamera'"
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_88" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleMinusCamera.OverlaySlot_88'"
+   End Object
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_89" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleMinusCamera.OverlaySlot_89'"
+   End Object
+   Begin Object Name="OverlaySlot_88" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleMinusCamera.OverlaySlot_88'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Fill
+      Parent="/Script/UMG.Overlay'CircleMinusCamera'"
+      Content="/Script/UMG.Image'CircleImgMinusCamera'"
+   End Object
+   Begin Object Name="OverlaySlot_89" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleMinusCamera.OverlaySlot_89'"
+      HorizontalAlignment=HAlign_Center
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=4.000000)
+      Parent="/Script/UMG.Overlay'CircleMinusCamera'"
+      Content="/Script/UMG.TextBlock'CircleTextMinusCamera'"
+   End Object
+   Slots(0)="/Script/UMG.OverlaySlot'OverlaySlot_88'"
+   Slots(1)="/Script/UMG.OverlaySlot'OverlaySlot_89'"
+   bExpandedInDesigner=True
+   DisplayLabel="CircleMinusCamera"
+End Object
+Begin Object Class=/Script/UMG.Image Name="CircleImgMinusCamera" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleImgMinusCamera'"
+   Brush=(ImageSize=(X=48.000000,Y=48.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PauseCircle.T_PauseCircle'")
+   ColorAndOpacity=(R=1.000000,G=1.000000,B=1.000000,A=1.000000)
+   DisplayLabel="CircleImgMinusCamera"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="CircleTextMinusCamera" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleTextMinusCamera'"
+   Text=NSLOCTEXT("PauseMenu", "A2382BCEECB84F0F9919DAD1D240F60C", "−")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=30.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   DisplayLabel="CircleTextMinusCamera"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="BarBoxCamera" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.BarBoxCamera'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_92" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.BarBoxCamera.SizeBoxSlot_92'"
+   End Object
+   Begin Object Name="SizeBoxSlot_92" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.BarBoxCamera.SizeBoxSlot_92'"
+      Parent="/Script/UMG.SizeBox'BarBoxCamera'"
+      Content="/Script/UMG.ProgressBar'BarCamera'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_92'"
+   bOverride_WidthOverride=True
+   WidthOverride=411.000000
+   bOverride_HeightOverride=True
+   HeightOverride=21.000000
+   bExpandedInDesigner=True
+   DisplayLabel="BarBoxCamera"
+End Object
+Begin Object Class=/Script/UMG.ProgressBar Name="BarCamera" ExportPath="/Script/UMG.ProgressBar'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.BarCamera'"
+   WidgetStyle=(BackgroundImage=(ImageSize=(X=411.000000,Y=21.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PausePipsOff.T_PausePipsOff'"),FillImage=(ImageSize=(X=411.000000,Y=21.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PausePipsOn.T_PausePipsOn'"),MarqueeImage=(ImageSize=(X=411.000000,Y=21.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PausePipsOn.T_PausePipsOn'"))
+   Percent=0.500000
+   FillColorAndOpacity=(R=1.000000,G=1.000000,B=1.000000,A=1.000000)
+   bIsVariable=True
+   DisplayLabel="BarCamera"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="CircleBoxPlusCamera" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxPlusCamera'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_96" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxPlusCamera.SizeBoxSlot_96'"
+   End Object
+   Begin Object Name="SizeBoxSlot_96" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleBoxPlusCamera.SizeBoxSlot_96'"
+      Parent="/Script/UMG.SizeBox'CircleBoxPlusCamera'"
+      Content="/Script/UMG.Overlay'CirclePlusCamera'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_96'"
+   bOverride_WidthOverride=True
+   WidthOverride=48.000000
+   bOverride_HeightOverride=True
+   HeightOverride=48.000000
+   bExpandedInDesigner=True
+   DisplayLabel="CircleBoxPlusCamera"
+End Object
+Begin Object Class=/Script/UMG.Overlay Name="CirclePlusCamera" ExportPath="/Script/UMG.Overlay'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CirclePlusCamera'"
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_94" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CirclePlusCamera.OverlaySlot_94'"
+   End Object
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_95" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CirclePlusCamera.OverlaySlot_95'"
+   End Object
+   Begin Object Name="OverlaySlot_94" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CirclePlusCamera.OverlaySlot_94'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Fill
+      Parent="/Script/UMG.Overlay'CirclePlusCamera'"
+      Content="/Script/UMG.Image'CircleImgPlusCamera'"
+   End Object
+   Begin Object Name="OverlaySlot_95" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CirclePlusCamera.OverlaySlot_95'"
+      HorizontalAlignment=HAlign_Center
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=4.000000)
+      Parent="/Script/UMG.Overlay'CirclePlusCamera'"
+      Content="/Script/UMG.TextBlock'CircleTextPlusCamera'"
+   End Object
+   Slots(0)="/Script/UMG.OverlaySlot'OverlaySlot_94'"
+   Slots(1)="/Script/UMG.OverlaySlot'OverlaySlot_95'"
+   bExpandedInDesigner=True
+   DisplayLabel="CirclePlusCamera"
+End Object
+Begin Object Class=/Script/UMG.Image Name="CircleImgPlusCamera" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleImgPlusCamera'"
+   Brush=(ImageSize=(X=48.000000,Y=48.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PauseCircle.T_PauseCircle'")
+   ColorAndOpacity=(R=1.000000,G=1.000000,B=1.000000,A=1.000000)
+   DisplayLabel="CircleImgPlusCamera"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="CircleTextPlusCamera" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.CircleTextPlusCamera'"
+   Text=NSLOCTEXT("PauseMenu", "24DA6ACC142C40EFBAD08AB6849E1470", "＋")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=30.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   DisplayLabel="CircleTextPlusCamera"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="ValueBoxCamera" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ValueBoxCamera'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_98" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ValueBoxCamera.SizeBoxSlot_98'"
+   End Object
+   Begin Object Name="SizeBoxSlot_98" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ValueBoxCamera.SizeBoxSlot_98'"
+      Parent="/Script/UMG.SizeBox'ValueBoxCamera'"
+      Content="/Script/UMG.TextBlock'ValueCamera'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_98'"
+   bOverride_WidthOverride=True
+   WidthOverride=60.000000
+   bExpandedInDesigner=True
+   DisplayLabel="ValueBoxCamera"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="ValueCamera" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ValueCamera'"
+   Text=NSLOCTEXT("PauseMenu", "138DEA6784354ACE9DDF98CD5ED04975", "5")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=30.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   Justification=Right
+   bIsVariable=True
+   DisplayLabel="ValueCamera"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="RowBoxGrab" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowBoxGrab'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_101" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowBoxGrab.SizeBoxSlot_101'"
+   End Object
+   Begin Object Name="SizeBoxSlot_101" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowBoxGrab.SizeBoxSlot_101'"
+      Parent="/Script/UMG.SizeBox'RowBoxGrab'"
+      Content="/Script/UMG.Overlay'RowOverlayGrab'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_101'"
+   bOverride_WidthOverride=True
+   WidthOverride=900.000000
+   bOverride_HeightOverride=True
+   HeightOverride=78.000000
+   bIsVariable=True
+   bExpandedInDesigner=True
+   DisplayLabel="RowBoxGrab"
+End Object
+Begin Object Class=/Script/UMG.Overlay Name="RowOverlayGrab" ExportPath="/Script/UMG.Overlay'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlayGrab'"
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_102" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlayGrab.OverlaySlot_102'"
+   End Object
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_103" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlayGrab.OverlaySlot_103'"
+   End Object
+   Begin Object Name="OverlaySlot_102" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlayGrab.OverlaySlot_102'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Fill
+      Parent="/Script/UMG.Overlay'RowOverlayGrab'"
+      Content="/Script/UMG.Image'RowGrab'"
+   End Object
+   Begin Object Name="OverlaySlot_103" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowOverlayGrab.OverlaySlot_103'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=27.000000,Top=0.000000,Right=27.000000,Bottom=0.000000)
+      Parent="/Script/UMG.Overlay'RowOverlayGrab'"
+      Content="/Script/UMG.HorizontalBox'RowContentGrab'"
+   End Object
+   Slots(0)="/Script/UMG.OverlaySlot'OverlaySlot_102'"
+   Slots(1)="/Script/UMG.OverlaySlot'OverlaySlot_103'"
+   bExpandedInDesigner=True
+   DisplayLabel="RowOverlayGrab"
+End Object
+Begin Object Class=/Script/UMG.Image Name="RowGrab" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowGrab'"
+   Brush=(ImageSize=(X=96.000000,Y=78.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PauseRow.T_PauseRow'",DrawAs=Box,Margin=(Left=0.300000,Top=0.300000,Right=0.300000,Bottom=0.300000))
+   ColorAndOpacity=(R=0.863157,G=0.814847,B=0.701102,A=1.000000)
+   bIsVariable=True
+   DisplayLabel="RowGrab"
+End Object
+Begin Object Class=/Script/UMG.HorizontalBox Name="RowContentGrab" ExportPath="/Script/UMG.HorizontalBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentGrab'"
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_105" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentGrab.HorizontalBoxSlot_105'"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_109" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentGrab.HorizontalBoxSlot_109'"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_113" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentGrab.HorizontalBoxSlot_113'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_105" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentGrab.HorizontalBoxSlot_105'"
+      VerticalAlignment=VAlign_Center
+      Parent="/Script/UMG.HorizontalBox'RowContentGrab'"
+      Content="/Script/UMG.SizeBox'LabelBoxGrab'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_109" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentGrab.HorizontalBoxSlot_109'"
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=0.000000,Top=0.000000,Right=14.000000,Bottom=0.000000)
+      Parent="/Script/UMG.HorizontalBox'RowContentGrab'"
+      Content="/Script/UMG.SizeBox'ChipBoxGrabAuto'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_113" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.RowContentGrab.HorizontalBoxSlot_113'"
+      VerticalAlignment=VAlign_Center
+      Parent="/Script/UMG.HorizontalBox'RowContentGrab'"
+      Content="/Script/UMG.SizeBox'ChipBoxGrabButton'"
+   End Object
+   Slots(0)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_105'"
+   Slots(1)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_109'"
+   Slots(2)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_113'"
+   bExpandedInDesigner=True
+   DisplayLabel="RowContentGrab"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="LabelBoxGrab" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.LabelBoxGrab'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_104" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.LabelBoxGrab.SizeBoxSlot_104'"
+   End Object
+   Begin Object Name="SizeBoxSlot_104" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.LabelBoxGrab.SizeBoxSlot_104'"
+      Parent="/Script/UMG.SizeBox'LabelBoxGrab'"
+      Content="/Script/UMG.TextBlock'LabelGrab'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_104'"
+   bOverride_WidthOverride=True
+   WidthOverride=170.000000
+   bExpandedInDesigner=True
+   DisplayLabel="LabelBoxGrab"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="LabelGrab" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.LabelGrab'"
+   Text=NSLOCTEXT("PauseMenu", "28B7DA2A486A48FEB486408E5C015825", "崖つかまり")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=27.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   DisplayLabel="LabelGrab"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="ChipBoxGrabAuto" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipBoxGrabAuto'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_106" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipBoxGrabAuto.SizeBoxSlot_106'"
+   End Object
+   Begin Object Name="SizeBoxSlot_106" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipBoxGrabAuto.SizeBoxSlot_106'"
+      Parent="/Script/UMG.SizeBox'ChipBoxGrabAuto'"
+      Content="/Script/UMG.Overlay'ChipOverlayGrabAuto'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_106'"
+   bOverride_WidthOverride=True
+   WidthOverride=130.000000
+   bOverride_HeightOverride=True
+   HeightOverride=54.000000
+   bExpandedInDesigner=True
+   DisplayLabel="ChipBoxGrabAuto"
+End Object
+Begin Object Class=/Script/UMG.Overlay Name="ChipOverlayGrabAuto" ExportPath="/Script/UMG.Overlay'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayGrabAuto'"
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_107" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayGrabAuto.OverlaySlot_107'"
+   End Object
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_108" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayGrabAuto.OverlaySlot_108'"
+   End Object
+   Begin Object Name="OverlaySlot_107" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayGrabAuto.OverlaySlot_107'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Fill
+      Parent="/Script/UMG.Overlay'ChipOverlayGrabAuto'"
+      Content="/Script/UMG.Image'ChipGrabAuto'"
+   End Object
+   Begin Object Name="OverlaySlot_108" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayGrabAuto.OverlaySlot_108'"
+      HorizontalAlignment=HAlign_Center
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=2.000000)
+      Parent="/Script/UMG.Overlay'ChipOverlayGrabAuto'"
+      Content="/Script/UMG.TextBlock'ChipTextGrabAuto'"
+   End Object
+   Slots(0)="/Script/UMG.OverlaySlot'OverlaySlot_107'"
+   Slots(1)="/Script/UMG.OverlaySlot'OverlaySlot_108'"
+   bExpandedInDesigner=True
+   DisplayLabel="ChipOverlayGrabAuto"
+End Object
+Begin Object Class=/Script/UMG.Image Name="ChipGrabAuto" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipGrabAuto'"
+   Brush=(ImageSize=(X=108.000000,Y=54.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PauseChip.T_PauseChip'",DrawAs=Box,Margin=(Left=0.500000,Top=0.500000,Right=0.500000,Bottom=0.500000))
+   ColorAndOpacity=(R=0.584078,G=0.371238,B=0.072272,A=1.000000)
+   bIsVariable=True
+   DisplayLabel="ChipGrabAuto"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="ChipTextGrabAuto" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipTextGrabAuto'"
+   Text=NSLOCTEXT("PauseMenu", "40F601A32E31471885714351E804084F", "自動")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=24.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.013702,G=0.012286,B=0.017642,A=1.000000))
+   bIsVariable=True
+   DisplayLabel="ChipTextGrabAuto"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="ChipBoxGrabButton" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipBoxGrabButton'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_110" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipBoxGrabButton.SizeBoxSlot_110'"
+   End Object
+   Begin Object Name="SizeBoxSlot_110" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipBoxGrabButton.SizeBoxSlot_110'"
+      Parent="/Script/UMG.SizeBox'ChipBoxGrabButton'"
+      Content="/Script/UMG.Overlay'ChipOverlayGrabButton'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_110'"
+   bOverride_WidthOverride=True
+   WidthOverride=250.000000
+   bOverride_HeightOverride=True
+   HeightOverride=54.000000
+   bExpandedInDesigner=True
+   DisplayLabel="ChipBoxGrabButton"
+End Object
+Begin Object Class=/Script/UMG.Overlay Name="ChipOverlayGrabButton" ExportPath="/Script/UMG.Overlay'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayGrabButton'"
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_111" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayGrabButton.OverlaySlot_111'"
+   End Object
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_112" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayGrabButton.OverlaySlot_112'"
+   End Object
+   Begin Object Name="OverlaySlot_111" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayGrabButton.OverlaySlot_111'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Fill
+      Parent="/Script/UMG.Overlay'ChipOverlayGrabButton'"
+      Content="/Script/UMG.Image'ChipGrabButton'"
+   End Object
+   Begin Object Name="OverlaySlot_112" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayGrabButton.OverlaySlot_112'"
+      HorizontalAlignment=HAlign_Center
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=2.000000)
+      Parent="/Script/UMG.Overlay'ChipOverlayGrabButton'"
+      Content="/Script/UMG.TextBlock'ChipTextGrabButton'"
+   End Object
+   Slots(0)="/Script/UMG.OverlaySlot'OverlaySlot_111'"
+   Slots(1)="/Script/UMG.OverlaySlot'OverlaySlot_112'"
+   bExpandedInDesigner=True
+   DisplayLabel="ChipOverlayGrabButton"
+End Object
+Begin Object Class=/Script/UMG.Image Name="ChipGrabButton" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipGrabButton'"
+   Brush=(ImageSize=(X=108.000000,Y=54.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PauseChip.T_PauseChip'",DrawAs=Box,Margin=(Left=0.500000,Top=0.500000,Right=0.500000,Bottom=0.500000))
+   ColorAndOpacity=(R=1.000000,G=1.000000,B=1.000000,A=1.000000)
+   bIsVariable=True
+   DisplayLabel="ChipGrabButton"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="ChipTextGrabButton" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipTextGrabButton'"
+   Text=NSLOCTEXT("PauseMenu", "C4A1FE93A6B845138D65275BC787C4B6", "ボタン（Q / F）")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=24.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.046665,G=0.042311,B=0.059511,A=1.000000))
+   bIsVariable=True
+   DisplayLabel="ChipTextGrabButton"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="BodyGrab" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.BodyGrab'"
+   Text=NSLOCTEXT("PauseMenu", "059C6C6AECCF420AB536E5767CD6999F", "自動：崖に向かって落ちているときに、ボタンなしでつかまります。")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Default",Size=22.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.090842,G=0.082283,B=0.111932,A=1.000000))
+   AutoWrapText=True
+   DisplayLabel="BodyGrab"
+End Object
+Begin Object Class=/Script/UMG.VerticalBox Name="PageAch" ExportPath="/Script/UMG.VerticalBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageAch'"
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_117" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageAch.VerticalBoxSlot_117'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_118" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageAch.VerticalBoxSlot_118'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_122" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageAch.VerticalBoxSlot_122'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_117" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageAch.VerticalBoxSlot_117'"
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=27.000000)
+      Parent="/Script/UMG.VerticalBox'PageAch'"
+      Content="/Script/UMG.TextBlock'HeadingAch'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_118" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageAch.VerticalBoxSlot_118'"
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=27.000000)
+      Parent="/Script/UMG.VerticalBox'PageAch'"
+      Content="/Script/UMG.TextBlock'BodyAch'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_122" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageAch.VerticalBoxSlot_122'"
+      HorizontalAlignment=HAlign_Left
+      Parent="/Script/UMG.VerticalBox'PageAch'"
+      Content="/Script/UMG.SizeBox'ChipBoxAchOpen'"
+   End Object
+   Slots(0)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_117'"
+   Slots(1)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_118'"
+   Slots(2)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_122'"
+   bIsVariable=True
+   bExpandedInDesigner=True
+   DisplayLabel="PageAch"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="HeadingAch" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.HeadingAch'"
+   Text=NSLOCTEXT("PauseMenu", "A0371A1973AB44D6ADFEC1D7285C9888", "実績")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseMincho.F_PauseMincho'",TypefaceFontName="SemiBold",Size=36.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   DisplayLabel="HeadingAch"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="BodyAch" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.BodyAch'"
+   Text=NSLOCTEXT("PauseMenu", "E7740951B45E40C5B0573169DD52974A", "達成した実績を一覧で見ます。")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Default",Size=22.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.090842,G=0.082283,B=0.111932,A=1.000000))
+   AutoWrapText=True
+   DisplayLabel="BodyAch"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="ChipBoxAchOpen" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipBoxAchOpen'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_119" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipBoxAchOpen.SizeBoxSlot_119'"
+   End Object
+   Begin Object Name="SizeBoxSlot_119" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipBoxAchOpen.SizeBoxSlot_119'"
+      Parent="/Script/UMG.SizeBox'ChipBoxAchOpen'"
+      Content="/Script/UMG.Overlay'ChipOverlayAchOpen'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_119'"
+   bOverride_WidthOverride=True
+   WidthOverride=300.000000
+   bOverride_HeightOverride=True
+   HeightOverride=54.000000
+   bExpandedInDesigner=True
+   DisplayLabel="ChipBoxAchOpen"
+End Object
+Begin Object Class=/Script/UMG.Overlay Name="ChipOverlayAchOpen" ExportPath="/Script/UMG.Overlay'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayAchOpen'"
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_120" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayAchOpen.OverlaySlot_120'"
+   End Object
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_121" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayAchOpen.OverlaySlot_121'"
+   End Object
+   Begin Object Name="OverlaySlot_120" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayAchOpen.OverlaySlot_120'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Fill
+      Parent="/Script/UMG.Overlay'ChipOverlayAchOpen'"
+      Content="/Script/UMG.Image'ChipAchOpen'"
+   End Object
+   Begin Object Name="OverlaySlot_121" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayAchOpen.OverlaySlot_121'"
+      HorizontalAlignment=HAlign_Center
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=2.000000)
+      Parent="/Script/UMG.Overlay'ChipOverlayAchOpen'"
+      Content="/Script/UMG.TextBlock'ChipTextAchOpen'"
+   End Object
+   Slots(0)="/Script/UMG.OverlaySlot'OverlaySlot_120'"
+   Slots(1)="/Script/UMG.OverlaySlot'OverlaySlot_121'"
+   bExpandedInDesigner=True
+   DisplayLabel="ChipOverlayAchOpen"
+End Object
+Begin Object Class=/Script/UMG.Image Name="ChipAchOpen" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipAchOpen'"
+   Brush=(ImageSize=(X=108.000000,Y=54.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PauseChip.T_PauseChip'",DrawAs=Box,Margin=(Left=0.500000,Top=0.500000,Right=0.500000,Bottom=0.500000))
+   ColorAndOpacity=(R=0.024158,G=0.023153,B=0.033105,A=1.000000)
+   bIsVariable=True
+   DisplayLabel="ChipAchOpen"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="ChipTextAchOpen" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipTextAchOpen'"
+   Text=NSLOCTEXT("PauseMenu", "25CB6F8417454C489037BC1A9470337E", "実績一覧を開く")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=24.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.930111,G=0.904661,B=0.838799,A=1.000000))
+   bIsVariable=True
+   DisplayLabel="ChipTextAchOpen"
+End Object
+Begin Object Class=/Script/UMG.VerticalBox Name="PageConfirm" ExportPath="/Script/UMG.VerticalBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageConfirm'"
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_124" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageConfirm.VerticalBoxSlot_124'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_125" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageConfirm.VerticalBoxSlot_125'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_134" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageConfirm.VerticalBoxSlot_134'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_124" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageConfirm.VerticalBoxSlot_124'"
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=27.000000)
+      Parent="/Script/UMG.VerticalBox'PageConfirm'"
+      Content="/Script/UMG.TextBlock'HeadingConfirm'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_125" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageConfirm.VerticalBoxSlot_125'"
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=27.000000)
+      Parent="/Script/UMG.VerticalBox'PageConfirm'"
+      Content="/Script/UMG.TextBlock'BodyConfirm'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_134" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PageConfirm.VerticalBoxSlot_134'"
+      HorizontalAlignment=HAlign_Left
+      Parent="/Script/UMG.VerticalBox'PageConfirm'"
+      Content="/Script/UMG.HorizontalBox'YesNo'"
+   End Object
+   Slots(0)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_124'"
+   Slots(1)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_125'"
+   Slots(2)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_134'"
+   bIsVariable=True
+   bExpandedInDesigner=True
+   DisplayLabel="PageConfirm"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="HeadingConfirm" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.HeadingConfirm'"
+   Text=NSLOCTEXT("PauseMenu", "65670E1B323F4BBCB18C76955C6DF9BF", "ステージをやり直す")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseMincho.F_PauseMincho'",TypefaceFontName="SemiBold",Size=36.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   bIsVariable=True
+   DisplayLabel="HeadingConfirm"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="BodyConfirm" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.BodyConfirm'"
+   Text=NSLOCTEXT("PauseMenu", "C19F11FD4168483CBDF6E4CBAFEACE6A", "このエリアを最初から始めます。よろしいですか？")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Default",Size=22.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.090842,G=0.082283,B=0.111932,A=1.000000))
+   AutoWrapText=True
+   bIsVariable=True
+   DisplayLabel="BodyConfirm"
+End Object
+Begin Object Class=/Script/UMG.HorizontalBox Name="YesNo" ExportPath="/Script/UMG.HorizontalBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.YesNo'"
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_129" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.YesNo.HorizontalBoxSlot_129'"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="HorizontalBoxSlot_133" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.YesNo.HorizontalBoxSlot_133'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_129" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.YesNo.HorizontalBoxSlot_129'"
+      Padding=(Left=0.000000,Top=0.000000,Right=20.000000,Bottom=0.000000)
+      Parent="/Script/UMG.HorizontalBox'YesNo'"
+      Content="/Script/UMG.SizeBox'ChipBoxYes'"
+   End Object
+   Begin Object Name="HorizontalBoxSlot_133" ExportPath="/Script/UMG.HorizontalBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.YesNo.HorizontalBoxSlot_133'"
+      Parent="/Script/UMG.HorizontalBox'YesNo'"
+      Content="/Script/UMG.SizeBox'ChipBoxNo'"
+   End Object
+   Slots(0)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_129'"
+   Slots(1)="/Script/UMG.HorizontalBoxSlot'HorizontalBoxSlot_133'"
+   bExpandedInDesigner=True
+   DisplayLabel="YesNo"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="ChipBoxYes" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipBoxYes'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_126" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipBoxYes.SizeBoxSlot_126'"
+   End Object
+   Begin Object Name="SizeBoxSlot_126" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipBoxYes.SizeBoxSlot_126'"
+      Parent="/Script/UMG.SizeBox'ChipBoxYes'"
+      Content="/Script/UMG.Overlay'ChipOverlayYes'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_126'"
+   bOverride_WidthOverride=True
+   WidthOverride=170.000000
+   bOverride_HeightOverride=True
+   HeightOverride=54.000000
+   bExpandedInDesigner=True
+   DisplayLabel="ChipBoxYes"
+End Object
+Begin Object Class=/Script/UMG.Overlay Name="ChipOverlayYes" ExportPath="/Script/UMG.Overlay'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayYes'"
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_127" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayYes.OverlaySlot_127'"
+   End Object
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_128" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayYes.OverlaySlot_128'"
+   End Object
+   Begin Object Name="OverlaySlot_127" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayYes.OverlaySlot_127'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Fill
+      Parent="/Script/UMG.Overlay'ChipOverlayYes'"
+      Content="/Script/UMG.Image'ChipYes'"
+   End Object
+   Begin Object Name="OverlaySlot_128" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayYes.OverlaySlot_128'"
+      HorizontalAlignment=HAlign_Center
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=2.000000)
+      Parent="/Script/UMG.Overlay'ChipOverlayYes'"
+      Content="/Script/UMG.TextBlock'ChipTextYes'"
+   End Object
+   Slots(0)="/Script/UMG.OverlaySlot'OverlaySlot_127'"
+   Slots(1)="/Script/UMG.OverlaySlot'OverlaySlot_128'"
+   bExpandedInDesigner=True
+   DisplayLabel="ChipOverlayYes"
+End Object
+Begin Object Class=/Script/UMG.Image Name="ChipYes" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipYes'"
+   Brush=(ImageSize=(X=108.000000,Y=54.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PauseChip.T_PauseChip'",DrawAs=Box,Margin=(Left=0.500000,Top=0.500000,Right=0.500000,Bottom=0.500000))
+   ColorAndOpacity=(R=0.024158,G=0.023153,B=0.033105,A=1.000000)
+   bIsVariable=True
+   DisplayLabel="ChipYes"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="ChipTextYes" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipTextYes'"
+   Text=NSLOCTEXT("PauseMenu", "B3BAA60ED5D246E5B918DDD36CE57673", "はい")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=24.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.930111,G=0.904661,B=0.838799,A=1.000000))
+   bIsVariable=True
+   DisplayLabel="ChipTextYes"
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="ChipBoxNo" ExportPath="/Script/UMG.SizeBox'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipBoxNo'"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="SizeBoxSlot_130" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipBoxNo.SizeBoxSlot_130'"
+   End Object
+   Begin Object Name="SizeBoxSlot_130" ExportPath="/Script/UMG.SizeBoxSlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipBoxNo.SizeBoxSlot_130'"
+      Parent="/Script/UMG.SizeBox'ChipBoxNo'"
+      Content="/Script/UMG.Overlay'ChipOverlayNo'"
+   End Object
+   Slots(0)="/Script/UMG.SizeBoxSlot'SizeBoxSlot_130'"
+   bOverride_WidthOverride=True
+   WidthOverride=170.000000
+   bOverride_HeightOverride=True
+   HeightOverride=54.000000
+   bExpandedInDesigner=True
+   DisplayLabel="ChipBoxNo"
+End Object
+Begin Object Class=/Script/UMG.Overlay Name="ChipOverlayNo" ExportPath="/Script/UMG.Overlay'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayNo'"
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_131" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayNo.OverlaySlot_131'"
+   End Object
+   Begin Object Class=/Script/UMG.OverlaySlot Name="OverlaySlot_132" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayNo.OverlaySlot_132'"
+   End Object
+   Begin Object Name="OverlaySlot_131" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayNo.OverlaySlot_131'"
+      HorizontalAlignment=HAlign_Fill
+      VerticalAlignment=VAlign_Fill
+      Parent="/Script/UMG.Overlay'ChipOverlayNo'"
+      Content="/Script/UMG.Image'ChipNo'"
+   End Object
+   Begin Object Name="OverlaySlot_132" ExportPath="/Script/UMG.OverlaySlot'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipOverlayNo.OverlaySlot_132'"
+      HorizontalAlignment=HAlign_Center
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=2.000000)
+      Parent="/Script/UMG.Overlay'ChipOverlayNo'"
+      Content="/Script/UMG.TextBlock'ChipTextNo'"
+   End Object
+   Slots(0)="/Script/UMG.OverlaySlot'OverlaySlot_131'"
+   Slots(1)="/Script/UMG.OverlaySlot'OverlaySlot_132'"
+   bExpandedInDesigner=True
+   DisplayLabel="ChipOverlayNo"
+End Object
+Begin Object Class=/Script/UMG.Image Name="ChipNo" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipNo'"
+   Brush=(ImageSize=(X=108.000000,Y=54.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PauseChip.T_PauseChip'",DrawAs=Box,Margin=(Left=0.500000,Top=0.500000,Right=0.500000,Bottom=0.500000))
+   ColorAndOpacity=(R=0.863157,G=0.814847,B=0.701102,A=1.000000)
+   bIsVariable=True
+   DisplayLabel="ChipNo"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="ChipTextNo" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.ChipTextNo'"
+   Text=NSLOCTEXT("PauseMenu", "8FA32FA678F5409DB5E2BA96E4BB4E8B", "いいえ")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Bold",Size=24.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.024158,G=0.023153,B=0.033105,A=1.000000))
+   bIsVariable=True
+   DisplayLabel="ChipTextNo"
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="KeyHint" ExportPath="/Script/UMG.TextBlock'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.KeyHint'"
+   Text=NSLOCTEXT("PauseMenu", "F9E9BD06A3614FC79A4726D4C881DDB1", "↑↓ 選ぶ　　←→ 調整　　Enter 決定　　Esc 戻る")
+   Font=(FontObject="/Script/Engine.Font'/Game/UI/PauseMenu/F_PauseGothic.F_PauseGothic'",TypefaceFontName="Default",Size=21.000000,LetterSpacing=0)
+   ColorAndOpacity=(SpecifiedColor=(R=0.090842,G=0.082283,B=0.111932,A=1.000000))
+   DisplayLabel="KeyHint"
+End Object
