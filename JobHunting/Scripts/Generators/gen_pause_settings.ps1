@@ -99,21 +99,23 @@ foreach ($action in 'IA_Look', 'IA_MouseLook') {
   Unlink $ev 'ActionValue_X' $aim 'X Axis'
   Unlink $ev 'ActionValue_Y' $aim 'Y Axis'
   $p = PosOf $aim
-  $x = $p[0] - 40; $y = $p[1] + 260
-  $gi = New-Call $STATICS 'GetGameInstance' $true ($x - 300) ($y + 120)
+  # In a row to the right of where Aim was (Aim moves on past them), inside the band between the two look events -
+  # below them is the jump section.
+  $x = $p[0]; $y = $p[1]
+  $gi = New-Call $STATICS 'GetGameInstance' $true ($x - 200) ($y + 140)
   Add-Pin $gi 'ReturnValue' 'out' 'object' '' $GAMEINST
-  $cast = New-Node '/Script/BlueprintGraph.K2Node_DynamicCast' @("TargetType=`"$GI_CLASS`"") ($x - 60) ($y - 260)
+  $cast = New-Node '/Script/BlueprintGraph.K2Node_DynamicCast' @("TargetType=`"$GI_CLASS`"") $x $y
   Add-Exec $cast
   Add-Pin $cast 'CastFailed' 'out' 'exec'
   Add-Pin $cast 'Object' 'in' 'object' '' $OBJECT
   Add-Pin $cast $GI_OUT 'out' 'object' '' $GI_CLASS
   Add-Pin $cast 'bSuccess' 'out' 'bool'
   Connect $gi 'ReturnValue' $cast 'Object'
-  $level = GiGet $cast 'CameraLevel' 'int' '' ($x - 300) ($y + 220)
-  $d = New-Call $MATH 'Conv_IntToDouble' $true ($x - 100) ($y + 220)
+  $level = GiGet $cast 'CameraLevel' 'int' '' ($x + 280) ($y + 140)
+  $d = New-Call $MATH 'Conv_IntToDouble' $true ($x + 480) ($y + 140)
   Add-Pin $d 'InInt' 'in' 'int'; Add-Pin $d 'ReturnValue' 'out' 'real' 'double'
   Connect $level 'CameraLevel' $d 'InInt'
-  $scale = New-Call $MATH 'MapRangeClamped' $true ($x + 100) ($y + 200)
+  $scale = New-Call $MATH 'MapRangeClamped' $true ($x + 680) ($y + 60)
   Add-Pin $scale 'Value' 'in' 'real' 'double'
   Add-Pin $scale 'InRangeA' 'in' 'real' 'double' $null '1.0'
   Add-Pin $scale 'InRangeB' 'in' 'real' 'double' $null '10.0'
@@ -121,8 +123,8 @@ foreach ($action in 'IA_Look', 'IA_MouseLook') {
   Add-Pin $scale 'OutRangeB' 'in' 'real' 'double' $null $CAM_MAX
   Add-Pin $scale 'ReturnValue' 'out' 'real' 'double'
   Connect $d 'ReturnValue' $scale 'Value'
-  foreach ($axis in @(@('ActionValue_X', 'X Axis', 0), @('ActionValue_Y', 'Y Axis', 90))) {
-    $m = New-Operator 'Multiply' 'Multiply_DoubleDouble' 'real' 'double' 'real' ($x + 350) ($y + $axis[2])
+  foreach ($axis in @(@('ActionValue_X', 'X Axis', 0), @('ActionValue_Y', 'Y Axis', 110))) {
+    $m = New-Operator 'Multiply' 'Multiply_DoubleDouble' 'real' 'double' 'real' ($x + 980) ($y + 40 + $axis[2])
     (Get-Pin $m 'ReturnValue').Sub = 'double'
     Wire $m 'A' $ev $axis[0]
     Connect $scale 'ReturnValue' $m 'B'
@@ -131,7 +133,7 @@ foreach ($action in 'IA_Look', 'IA_MouseLook') {
   Wire $cast 'execute' $ev 'Triggered'
   Wire $cast 'then' $aim 'execute'
   # Move Aim right, out of the new nodes' way.
-  $blocks[$aim] = $blocks[$aim] -replace 'NodePosX=-?\d+', "NodePosX=$($p[0] + 420)"
+  $blocks[$aim] = $blocks[$aim] -replace 'NodePosX=-?\d+', "NodePosX=$($p[0] + 1250)"
 }
 
 # ----- write -----
