@@ -198,9 +198,45 @@ Connect $startNow 'ReturnValue' $c1b 'OpenStart'
 $c2 = ISet 'Cat' 550 0 0
 $c3 = ISet 'Row' 800 0 0
 $c4 = BSet 'InPanel' 1050 0 'false'
-$c5 = Self 'Refresh' 1300 0
+# Step 3 (2026-12-04): the settings from the game instance - the title screen's Master / BGM / SE Volume (0..1, shown
+# 0..10), CameraLevel (1..10) and AutoGrab - so both menus show and change the same values.
+function GiCastExec([double]$x, [double]$y) {
+  $gi = New-Call $STATICS 'GetGameInstance' $true ($x - 250) ($y + 200)
+  Add-Pin $gi 'ReturnValue' 'out' 'object' '' $GAMEINST
+  $cast = New-Node '/Script/BlueprintGraph.K2Node_DynamicCast' @("TargetType=`"$GI_CLASS`"") $x $y
+  Add-Exec $cast
+  Add-Pin $cast 'CastFailed' 'out' 'exec'
+  Add-Pin $cast 'Object' 'in' 'object' '' $OBJECT
+  Add-Pin $cast $GI_OUT 'out' 'object' '' $GI_CLASS
+  Add-Pin $cast 'bSuccess' 'out' 'bool'
+  Connect $gi 'ReturnValue' $cast 'Object'
+  return $cast
+}
+$loadCast = GiCastExec 1300 0
+$loads = @()
+$lx = 1600
+foreach ($v in @(@('VolMaster', 'Master Volume'), @('VolBgm', 'BGM Volume'), @('VolSe', 'SE Volume'))) {
+  $ten = New-Operator 'Multiply' 'Multiply_DoubleDouble' 'real' 'double' 'real' ($lx - 150) -250
+  (Get-Pin $ten 'ReturnValue').Sub = 'double'
+  Connect (GiGet $loadCast $v[1] 'real' 'double' ($lx - 350) -250) $v[1] $ten 'A'; (Get-Pin $ten 'B').Default = '10.0'
+  $round = MathPure 'Round' @('A|in|real|double', 'ReturnValue|out|int') ($lx - 50) -150
+  Connect $ten 'ReturnValue' $round 'A'
+  $set = ISet $v[0] $lx 0
+  Connect $round 'ReturnValue' $set $v[0]
+  $loads += $set; $lx += 300
+}
+$camSet = ISet 'Camera' $lx 0
+Connect (GiGet $loadCast 'CameraLevel' 'int' '' ($lx - 200) -200) 'CameraLevel' $camSet 'Camera'
+$loads += $camSet; $lx += 300
+$grabLoad = BSet 'GrabAuto' $lx 0
+Connect (GiGet $loadCast 'AutoGrab' 'bool' '' ($lx - 200) -200) 'AutoGrab' $grabLoad 'GrabAuto'
+$loads += $grabLoad; $lx += 300
+$c5 = Self 'Refresh' $lx 0
 Connect $construct 'then' $c1 'execute'
-Chain @($c1, $c1b, $c2, $c3, $c4, $c5)
+Chain @($c1, $c1b, $c2, $c3, $c4, $loadCast)
+Connect $loadCast 'then' $loads[0] 'execute'
+Chain (@($loads) + @($c5))
+Connect $loadCast 'CastFailed' $c5 'execute'
 
 # ----- Tick: the opening -----
 $tick = Ev 'Tick' 0 400
@@ -445,8 +481,42 @@ $bkRefresh = Self 'Refresh' 800 8900
 Connect $bk 'then' $bkSet 'execute'
 Chain @($bkSet, $bkSound, $bkRefresh)
 
+# ----- ApplySettings: the values back into the game instance (never quite 0: a silent BGM can lose its place), then
+# the BGM's volume the title screen's way (UpdateBGMVolum: BGM Volume x Master Volume). Sounds read SE / Master as
+# they play; the character reads CameraLevel every look and AutoGrab when it grabs.
+$ap = Custom 'ApplySettings' 0 12000
+$apCast = GiCastExec 300 12000
+Connect $ap 'then' $apCast 'execute'
+$applies = @()
+$ax = 650
+foreach ($v in @(@('VolMaster', 'Master Volume'), @('VolBgm', 'BGM Volume'), @('VolSe', 'SE Volume'))) {
+  $d = MathPure 'Conv_IntToDouble' @('InInt|in|int', 'ReturnValue|out|real|double') ($ax - 300) 12300
+  Connect (IGet $v[0] ($ax - 450) 12300) $v[0] $d 'InInt'
+  $tenth = New-Operator 'Multiply' 'Multiply_DoubleDouble' 'real' 'double' 'real' ($ax - 150) 12300
+  (Get-Pin $tenth 'ReturnValue').Sub = 'double'
+  Connect $d 'ReturnValue' $tenth 'A'; (Get-Pin $tenth 'B').Default = '0.1'
+  $floor = MathPure 'FMax' @('A|in|real|double', 'B|in|real|double||0.001', 'ReturnValue|out|real|double') ($ax - 50) 12450
+  Connect $tenth 'ReturnValue' $floor 'A'
+  $set = GiSet $apCast $v[1] 'real' 'double' $ax 12000
+  Connect $floor 'ReturnValue' $set $v[1]
+  $applies += $set; $ax += 350
+}
+$camApply = GiSet $apCast 'CameraLevel' 'int' '' $ax 12000
+Connect (IGet 'Camera' ($ax - 200) 12300) 'Camera' $camApply 'CameraLevel'
+$applies += $camApply; $ax += 350
+$grabApply = GiSet $apCast 'AutoGrab' 'bool' '' $ax 12000
+Connect (BGet 'GrabAuto' ($ax - 200) 12300) 'GrabAuto' $grabApply 'AutoGrab'
+$applies += $grabApply; $ax += 350
+$bgm = New-Call $GI_CLASS 'UpdateBGMVolum' $false $ax 12000
+Add-Pin $bgm 'self' 'in' 'object' '' $GI_CLASS
+Connect $apCast $GI_OUT $bgm 'self'
+$applies += $bgm
+Connect $apCast 'then' $applies[0] 'execute'
+Chain $applies
+
 # ----- Refresh -----
 $rf = Custom 'Refresh' 0 9500
+$rfApply = Self 'ApplySettings' 150 9350
 $rCat = IGet 'Cat' 100 9800
 $rRow = IGet 'Row' 100 10000
 $rIn = BGet 'InPanel' 100 10200
@@ -525,7 +595,8 @@ foreach ($c in @(@('Yes', 0), @('No', 1))) {
   $n = WidgetCall $IMAGE 'SetColorAndOpacity' "Chip$($c[0])" @('InColorAndOpacity|in|struct||LINEAR') $x 9500
   Connect $col 'ReturnValue' $n 'InColorAndOpacity'; $steps.Add($n); $x += 300
 }
-Connect $rf 'then' $steps[0] 'execute'
+Connect $rf 'then' $rfApply 'execute'
+Connect $rfApply 'then' $steps[0] 'execute'
 Chain $steps.ToArray()
 # The confirm page's words, by Cat.
 function SetWords($widget, $text, [double]$x, [double]$y) {
