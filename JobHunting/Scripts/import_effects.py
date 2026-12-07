@@ -16,6 +16,7 @@ TEXTURES = [
     os.path.join(SOURCE_DIR, "FeatherGold", "Texture", "Particle_Soft.png"),
     os.path.join(SOURCE_DIR, "FeatherGold", "Texture", "Star.png"),
     os.path.join(SOURCE_DIR, "StatUp", "Texture", "Chevron.png"),
+    os.path.join(SOURCE_DIR, "FlagConfetti", "Texture", "Confetti.png"),
 ]
 EFFECTS = [
     os.path.join(SOURCE_DIR, "FootRingSmoke", "NS_JumpPuff.efk"),
@@ -25,6 +26,8 @@ EFFECTS = [
     os.path.join(SOURCE_DIR, "StatUp", "StatUpTealForward.efk"),
     # the jump power-up (BP_Item2), 2026-12-07: build_statup_yellow_effect.ps1
     os.path.join(SOURCE_DIR, "StatUp", "StatUpYellow.efk"),
+    # the checkpoint flag standing up (BP_CheckpointFlag), 2026-12-07: build_flag_confetti_effect.ps1
+    os.path.join(SOURCE_DIR, "FlagConfetti", "FlagConfetti.efk"),
 ]
 
 
@@ -52,7 +55,7 @@ report = []
 report.append("textures: " + str(import_files(TEXTURES, TEXTURE_DIR)))
 report.append("effects: " + str(import_files(EFFECTS, EFFECT_DIR)))
 
-for name in ("NS_JumpPuff", "NS_DoubleJumpFeather", "FootSmoke", "StatUp", "StatUpTealForward", "StatUpYellow"):
+for name in ("NS_JumpPuff", "NS_DoubleJumpFeather", "FootSmoke", "StatUp", "StatUpTealForward", "StatUpYellow", "FlagConfetti"):
     effect = unreal.load_asset(EFFECT_DIR + "/" + name)
     report.append("%s: %s" % (name, effect))
     if effect:
