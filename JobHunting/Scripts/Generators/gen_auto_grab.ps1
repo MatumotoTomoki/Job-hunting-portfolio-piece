@@ -1,4 +1,4 @@
-﻿param([string]$OutDir, [string]$CharacterExport)
+param([string]$OutDir, [string]$CharacterExport)
 # The new pause menu, step 4 (the user, 2026-12-04, from a playtest: "崖つかまりを自動で"): with 崖つかまり = 自動 (the game
 # instance's AutoGrab, set in the pause menu), the character grabs a ledge without Q / F. Every tick, when
 #   AutoGrab is on, the character is falling (velocity Z < -50) and the move input points ahead (input . forward > 0.3)
@@ -14,7 +14,7 @@ $defs = Get-Content -LiteralPath (Join-Path $GenDir 'gen_hell_cage.ps1') -Encodi
 . ([ScriptBlock]::Create(($defs -join "`n")))
 
 $FALL_SPEED = '-50.0'   # cm/s down: falling, not the top of a jump
-$AHEAD = '0.3'          # move input . actor forward
+$AHEAD_MIN = '0.3'      # move input . actor forward (not $AHEAD: PowerShell names ignore case, $ahead is a node below)
 
 $text = [IO.File]::ReadAllText($CharacterExport, [Text.Encoding]::UTF8)
 $blocks = [ordered]@{}
@@ -101,7 +101,7 @@ $dot = New-Call $MATH 'Dot_VectorVector' $true ($x + 750) ($y + 650)
 Add-Pin $dot 'A' 'in' 'struct' '' $VECTOR; Add-Pin $dot 'B' 'in' 'struct' '' $VECTOR; Add-Pin $dot 'ReturnValue' 'out' 'real' 'double'
 Connect $input 'ReturnValue' $dot 'A'; Connect $fwd 'ReturnValue' $dot 'B'
 $ahead = New-Operator 'Greater' 'Greater_DoubleDouble' 'real' 'double' 'bool' ($x + 950) ($y + 650)
-Connect $dot 'ReturnValue' $ahead 'A'; (Get-Pin $ahead 'B').Default = $AHEAD
+Connect $dot 'ReturnValue' $ahead 'A'; (Get-Pin $ahead 'B').Default = $AHEAD_MIN
 $both = New-Call $MATH 'BooleanAND' $true ($x + 1100) ($y + 450)
 Add-Pin $both 'A' 'in' 'bool'; Add-Pin $both 'B' 'in' 'bool'; Add-Pin $both 'ReturnValue' 'out' 'bool'
 Connect $falling 'ReturnValue' $both 'A'; Connect $ahead 'ReturnValue' $both 'B'
