@@ -1,3 +1,4 @@
+# (2026-12-14: the wings are plump and shaded now; after this one run setup_wings_plump.py again, or they look flat.)
 # The wings' look (BP_Wings, area 4; the user, 2026-11-20): feathered angel wings in place of the four glowing
 # squashed spheres.
 #   SM_AngelWings  from build_wings_blender.py (SourceArt/Models/Heaven), vertex colours kept, no collision.
