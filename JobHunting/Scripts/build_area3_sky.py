@@ -4,8 +4,8 @@
 # floor, two cage traps, two checkpoint flags, three star coins. The route itself is area3_layout.py (checked jump by
 # jump there); this places it:
 #   A Cloud Harbor     start island, a run of vanishing clouds, an island ferry
-#   B Crosswind Beams  narrow marble beams with gusts from the side; a gilded trap island; star coin 1 downwind below
-#                      a beam, back by clouds; flag 1
+#   B Crosswind Beams  narrow marble beams with gusts from the side; a gilded trap island; the jump item downwind
+#                      below a beam, star coin 1 high beside it, back by clouds; flag 1
 #   C Updraft Gorge    updrafts up between islands (the second gusts); star coin 2 up a narrow third one
 #   D Island Chain     a rising island, a trap island, fading steps, a ferry, a vanishing cloud, a crumbling floor; flag 2
 #   E Storm Stair      steps into headwind gusts; star coin 3 at the end of a beam into a steady headwind; quick clouds
@@ -191,6 +191,9 @@ for piece in route.pieces:
         _, x, y, top = piece
         spawn(bp_class(COIN), unreal.Vector(x, y, top + 100.0), "Star Coin")
         coins += 1
+    elif kind == "item":
+        _, x, y, top = piece
+        spawn(bp_class(ITEMS + "/BP_Item2"), unreal.Vector(x, y, top + 100.0), "Jump Item")
     elif kind == "flag":
         _, x, y, top = piece
         # a flag stuck in the ground, broken until touched (since 2026-11-19; was a pickup item)
