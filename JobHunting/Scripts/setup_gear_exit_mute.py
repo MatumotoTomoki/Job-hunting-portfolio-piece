@@ -6,6 +6,7 @@
 #   BP_GearExit: ExitMix (SoundMix) = SM_GearExitMute
 # Graph: BP_GearExit_EventGraph.txt (Generators/gen_gear_exit.ps1). Safe to run again. With the editor closed:
 #   UnrealEditor-Cmd.exe <full path>\JobHunting.uproject -run=pythonscript -script=<full path>\setup_gear_exit_mute.py -unattended -nop4 -nosplash -stdout
+# 2026-12-14: the BGM is turned down, no longer silenced: run setup_area_move_bgm.py after this one.
 import os
 
 import unreal
