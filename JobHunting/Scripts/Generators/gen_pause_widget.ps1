@@ -74,7 +74,8 @@ function Canvas([double]$x, [double]$y, [double]$w, [double]$h, [double]$ax = 0,
   if ($auto) { $s += 'bAutoSize=True' }
   return $s
 }
-function Fill { @('LayoutData=(Anchors=(Minimum=(X=0.000000,Y=0.000000),Maximum=(X=1.000000,Y=1.000000)))') }
+# Offsets must be written out: a canvas slot's default is Right 100, Bottom 30 (left a gap until 2026-12-14).
+function Fill { @('LayoutData=(Offsets=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=0.000000),Anchors=(Minimum=(X=0.000000,Y=0.000000),Maximum=(X=1.000000,Y=1.000000)))') }
 
 $INK = '2b2a33'; $SUB = '55515e'; $PLATE = 'efe9da'; $GOLD = 'c9a44c'
 

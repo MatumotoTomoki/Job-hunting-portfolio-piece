@@ -7,6 +7,7 @@
 #   as the view comes back (BP_Lever_EventGraph.txt, Generators/gen_area_foundation.ps1).
 # Safe to run again. With the editor closed:
 #   UnrealEditor-Cmd.exe <full path>\JobHunting.uproject -run=pythonscript -script=<full path>\setup_mech_show_mute.py -unattended -nop4 -nosplash -stdout
+# 2026-12-14: the BGM is turned down, no longer silenced: run setup_area_move_bgm.py after this one.
 import os
 
 import unreal

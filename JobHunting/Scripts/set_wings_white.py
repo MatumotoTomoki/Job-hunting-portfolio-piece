@@ -1,3 +1,4 @@
+# (2026-12-14: the wings are plump and shaded now; after this one run setup_wings_plump.py again, or they look flat.)
 # Pure white, glowing wings (the user, 2026-12-02: "羽の色を真っ白で白く発光してほしい"). M_WingFeather used the mesh's
 # vertex colour (white, pale gold at the primaries' tips), so no Tint could make it all white. Its graph is rebuilt
 # without the vertex colour, keeping the parameter names (MI_WingFeather's values still apply):

@@ -8,6 +8,7 @@
 #   once the seal has shut (BP_GearArrival_EventGraph.txt).
 # Safe to run again. With the editor closed:
 #   UnrealEditor-Cmd.exe <full path>\JobHunting.uproject -run=pythonscript -script=<full path>\setup_gear_arrival_sound.py -unattended -nop4 -nosplash -stdout
+# 2026-12-14: the BGM is turned down, no longer silenced: run setup_area_move_bgm.py after this one.
 import os
 
 import unreal

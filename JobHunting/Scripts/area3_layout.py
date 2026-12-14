@@ -9,7 +9,7 @@
 #   ("timed", x, y, top, delay)                 BP_TimedPlatform; ("falling", x, y, top) BP_FallingFloor
 #   ("marble", x0, x1, y0, y1, top, thick)      a marble block
 #   ("wind", x, y, z, along, width, height, yaw, pitch, strength, max_speed, on, off, delay)  BP_WindZone (middle)
-#   ("coin", x, y, top), ("flag", x, y, top), ("trap", x0, x1, y0, y1, top), ("sign", x, y, z, yaw, text)
+#   ("coin", x, y, top), ("item", x, y, top) the jump power-up, ("flag", x, y, top), ("trap", x0, x1, y0, y1, top), ("sign", x, y, z, yaw, text)
 #   ("start", x, y, top), ("lever", x, y, top, yaw), ("stair", x, y, top, size, index), ("gate", x, y, top)
 import math
 
@@ -17,6 +17,8 @@ ISLAND_FOOT = 0.48
 CLOUD_FOOT = 0.8
 MOVER_SIZE = 350.0
 HARD = 0.9
+ITEM_JUMP_Z = 1000.0    # the jump velocity BP_Item2 gives
+GRAB_ABOVE = 215.0      # a ledge can be grabbed this far above the feet (capsule 90 + gen_ledge_grab.ps1's 125)
 
 
 class Route:
@@ -201,12 +203,21 @@ def build(base, jump_z, gravity, walk, plat):
     r.jump("beam 3 -> lure island", b3, lure, 0.0)
     r.add("trap", hx - 60.0 - 260.0 - 520.0, hx - 60.0 - 260.0 - 80.0, by - 220.0, by + 220.0, b3_top)
     r.add("lure", hx - 60.0 - 260.0 - 300.0, by, b3_top)
-    # Star coin 1: downwind off beam 4, a little cloud below; back by two clouds to the flag island.
+    # The jump item and star coin 1 (2026-12-14: players never noticed what the item did): the item on a wide cloud
+    # downwind below beam 4; the coin in plain sight on a cloud beside it, too high for a plain jump (or a ledge grab),
+    # in reach with the item. Away from the updrafts, which would carry anyone up. Back by three clouds to the flag island.
     b4, b4_top = beams[3]
     cx4, cy4 = middle(b4)
-    coin_cloud = r.cloud(hx + 60.0 + 560.0 + 80.0, cy4, b4_top - 100.0, 200.0)
-    r.jump("beam 4 -> coin cloud (downwind)", b4, coin_cloud, -100.0)
-    r.add("coin", hx + 60.0 + 560.0 + 80.0, cy4, b4_top - 100.0)
+    item_top = b4_top - 100.0
+    coin_cloud = r.cloud(hx + 60.0 + 560.0 + 80.0, cy4, item_top, 400.0)
+    r.jump("beam 4 -> item cloud (downwind)", b4, coin_cloud, -100.0)
+    r.add("item", hx + 60.0 + 560.0 + 80.0, cy4, item_top)
+    high_rise = 440.0
+    if not r.apex + GRAB_ABOVE < high_rise < ITEM_JUMP_Z ** 2 / (2.0 * gravity) - 50.0:
+        raise RuntimeError("The high coin cloud must need the jump item")
+    x, y = beyond(coin_cloud, E, 120.0, 0.4 * 360.0)
+    r.cloud(x, y, item_top + high_rise, 360.0)
+    r.add("coin", x, y, item_top + high_rise)
     top += 100.0
     x, y = beyond(previous, N, 330.0, 300.0)
     flag_island = r.island(x, y, top, 700.0)
