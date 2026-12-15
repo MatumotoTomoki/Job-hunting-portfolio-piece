@@ -1,0 +1,6 @@
+Begin Object Class=/Script/UMG.Image Name="PadHint" ExportPath="/Script/UMG.Image'/Game/UI/PauseMenu/WBP_PauseMenu.WBP_PauseMenu:WidgetTree.PadHint'"
+   Brush=(ImageSize=(X=516.000000,Y=40.000000),ResourceObject="/Script/Engine.Texture2D'/Game/UI/PauseMenu/T_PausePadHint.T_PausePadHint'")
+   bIsVariable=True
+   Visibility=Collapsed
+   DisplayLabel="PadHint"
+End Object
