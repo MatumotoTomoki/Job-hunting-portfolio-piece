@@ -103,19 +103,22 @@ function Show($widgetName, $widgetClass, $visibility, $x, $y) {
 }
 
 # BodyResume (the ゲームに戻る page) names the way back of the device in use (the user, 2026-12-15).
-function SetBody($words, $x, $y) {
-  $get = Node '/Script/BlueprintGraph.K2Node_VariableGet' 'K2Node_VariableGet' ($x - 40) ($y + 160) @("VariableReference=(MemberName=`"BodyResume`",bSelfContext=True)")
-  Pin $get 'BodyResume' 'out' "object:$TEXTBLOCK"
+function SetBody($words, $x, $y, $target = 'BodyResume') {
+  $get = Node '/Script/BlueprintGraph.K2Node_VariableGet' 'K2Node_VariableGet' ($x - 40) ($y + 160) @("VariableReference=(MemberName=`"$target`",bSelfContext=True)")
+  Pin $get $target 'out' "object:$TEXTBLOCK"
   $o = Node '/Script/BlueprintGraph.K2Node_CallFunction' 'K2Node_CallFunction' $x $y @("FunctionReference=(MemberParent=`"$TEXTBLOCK`",MemberName=`"SetText`")")
   Pin $o 'execute' 'in' 'exec'; Pin $o 'then' 'out' 'exec'
   Pin $o 'self' 'in' "object:$TEXTBLOCK" -extra 'PinFriendlyName=NSLOCTEXT("K2Node", "Target", "Target"),'
   Pin $o 'InText' 'in' 'text' $words
-  Connect $get 'BodyResume' $o 'self'
+  Connect $get $target $o 'self'
   return $o
 }
 $TEXTBLOCK = "/Script/CoreUObject.Class'/Script/UMG.TextBlock'"
 $PAD_WORDS = '決定でそのまま続きから。B ボタンでもすぐ戻れます。'
 $KEY_WORDS = '決定でそのまま続きから。Esc キーでもすぐ戻れます。'
+# 操作 > 崖つかまり: the ボタン chip names the grab key of the device in use (the user, 2026-12-16; IMC_Default: Q / F, RB).
+$PAD_GRAB = 'ボタン（RB）'
+$KEY_GRAB = 'ボタン（Q / F）'
 function Write-Nodes($file) {
   $text = ($script:nodes.Values | ForEach-Object { Format-Node $_ }) -join "`r`n"
   $out = Join-Path $OutDir $file
@@ -128,6 +131,11 @@ function Write-Nodes($file) {
 [void](SetBody $PAD_WORDS 2300 900)
 [void](SetBody $KEY_WORDS 3300 1400)
 Write-Nodes 'WBP_PauseMenu_PadHint_Body.txt'
+$script:nodes = [ordered]@{}
+# The second add-on: wired after the two BodyResume SetText (pad one -> upper, keyboard one -> lower).
+[void](SetBody $PAD_GRAB 0 0 'ChipTextGrabButton')
+[void](SetBody $KEY_GRAB 0 300 'ChipTextGrabButton')
+Write-Nodes 'WBP_PauseMenu_PadHint_Grab.txt'
 $script:nodes = [ordered]@{}
 
 $X = 0; $Y = 1200
@@ -148,5 +156,7 @@ $b1 = Show 'PadHint' 'Image' 'Collapsed' ($X + 2500) ($Y + 200)
 $b2 = Show 'KeyHint' 'TextBlock' 'HitTestInvisible' ($X + 2850) ($Y + 200)
 Connect $isKey 'then' $b1 'execute'; Connect $b1 'then' $b2 'execute'
 $a3 = SetBody $PAD_WORDS ($X + 2200) ($Y - 300); Connect $a2 'then' $a3 'execute'
+Connect $a3 'then' (SetBody $PAD_GRAB ($X + 2550) ($Y - 300) 'ChipTextGrabButton') 'execute'
 $b3 = SetBody $KEY_WORDS ($X + 3200) ($Y + 200); Connect $b2 'then' $b3 'execute'
+Connect $b3 'then' (SetBody $KEY_GRAB ($X + 3550) ($Y + 200) 'ChipTextGrabButton') 'execute'
 Write-Nodes 'WBP_PauseMenu_PadHint_Graph.txt'
